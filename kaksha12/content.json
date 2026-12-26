@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -8,21 +8,21 @@
       "chapters": [
         {
           "id": "hindi_1",
-          "title": "Hindi — Ab Tak Ke Paath (Bhag 1)",
+          "title": "Hindi: Ab Tak Ke Paath, Bhag 1",
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_1.mp3",
           "duration_sec": 1954,
           "size_bytes": 19543005
         },
         {
           "id": "hindi_2",
-          "title": "Hindi — Ab Tak Ke Paath (Bhag 2)",
+          "title": "Hindi: Ab Tak Ke Paath, Bhag 2",
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_2.mp3",
           "duration_sec": 1954,
           "size_bytes": 19543005
         },
         {
           "id": "hindi_3",
-          "title": "Hindi — Ab Tak Ke Paath (Bhag 3)",
+          "title": "Hindi: Ab Tak Ke Paath, Bhag 3",
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_3.mp3",
           "duration_sec": 1954,
           "size_bytes": 19543005
@@ -35,21 +35,21 @@
       "chapters": [
         {
           "id": "itihaas_1",
-          "title": "Itihaas — Ab Tak Ke Paath (Bhag 1)",
+          "title": "Itihaas: Ab Tak Ke Paath, Bhag 1",
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_1.mp3",
           "duration_sec": 2048,
           "size_bytes": 20484045
         },
         {
           "id": "itihaas_2",
-          "title": "Itihaas — Ab Tak Ke Paath (Bhag 2)",
+          "title": "Itihaas: Ab Tak Ke Paath, Bhag 2",
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_2.mp3",
           "duration_sec": 2048,
           "size_bytes": 20484045
         },
         {
           "id": "itihaas_3",
-          "title": "Itihaas — Ab Tak Ke Paath (Bhag 3)",
+          "title": "Itihaas: Ab Tak Ke Paath, Bhag 3",
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_3.mp3",
           "duration_sec": 2048,
           "size_bytes": 20484045
@@ -62,7 +62,7 @@
       "chapters": [
         {
           "id": "rajniti_1",
-          "title": "Rajniti Vigyan — Adhyay 1 se 3",
+          "title": "Rajniti Vigyan: Adhyay 1 se 3",
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_1.mp3",
           "duration_sec": 1760,
           "size_bytes": 17603685
@@ -75,7 +75,7 @@
       "chapters": [
         {
           "id": "english_1",
-          "title": "English — The Last Lesson",
+          "title": "English: The Last Lesson",
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_1.mp3",
           "duration_sec": 1211,
           "size_bytes": 12116565
