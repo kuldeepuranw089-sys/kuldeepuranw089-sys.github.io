@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-27",
- "version": 1,
+ "version": 2,
  "lessons": [
   {
    "lesson_id": "english_last_lesson_v2",
@@ -3032,7 +3032,14 @@
      "w": "message",
      "s": "M E S S A G E"
     }
-   ]
+   ],
+   "audio": {
+    "hard": {
+     "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_last_lesson_hard.mp3",
+     "duration_sec": 484,
+     "size_bytes": 4838142
+    }
+   }
   },
   {
    "lesson_id": "english_deep_water_v2",
@@ -5598,7 +5605,14 @@
      "w": "himself",
      "s": "H I M S E L F"
     }
-   ]
+   ],
+   "audio": {
+    "hard": {
+     "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_deep_water_hard.mp3",
+     "duration_sec": 422,
+     "size_bytes": 4224341
+    }
+   }
   },
   {
    "lesson_id": "english_lost_spring_v2",
@@ -8306,7 +8320,14 @@
      "w": "case",
      "s": "C A S E"
     }
-   ]
+   ],
+   "audio": {
+    "hard": {
+     "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_lost_spring_hard.mp3",
+     "duration_sec": 569,
+     "size_bytes": 5689182
+    }
+   }
   },
   {
    "lesson_id": "english_rattrap_v2",
@@ -11054,7 +11075,14 @@
      "w": "convincing",
      "s": "C O N V I N C I N G"
     }
-   ]
+   ],
+   "audio": {
+    "hard": {
+     "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_rattrap_hard.mp3",
+     "duration_sec": 469,
+     "size_bytes": 4686578
+    }
+   }
   },
   {
    "lesson_id": "english_indigo_v2",
@@ -13676,7 +13704,14 @@
      "w": "slavery",
      "s": "S L A V E R Y"
     }
-   ]
+   ],
+   "audio": {
+    "hard": {
+     "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_indigo_hard.mp3",
+     "duration_sec": 911,
+     "size_bytes": 9113137
+    }
+   }
   }
  ]
 }
