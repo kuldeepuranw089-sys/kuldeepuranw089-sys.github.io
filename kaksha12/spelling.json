@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-27",
- "version": 2,
+ "version": 3,
  "lessons": [
   {
    "lesson_id": "english_last_lesson_v2",
@@ -3038,6 +3038,11 @@
      "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_last_lesson_hard.mp3",
      "duration_sec": 484,
      "size_bytes": 4838142
+    },
+    "all": {
+     "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_last_lesson_all.mp3",
+     "duration_sec": 2000,
+     "size_bytes": 20006029
     }
    }
   },
