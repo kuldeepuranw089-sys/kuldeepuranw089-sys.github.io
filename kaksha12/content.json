@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -104,9 +104,9 @@
         {
           "id": "english_indigo",
           "title": "English - Indigo",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_indigo.mp3",
-          "duration_sec": 1268,
-          "size_bytes": 12682903
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_indigo_v2.mp3",
+          "duration_sec": 1651,
+          "size_bytes": 16511143
         }
       ]
     }
