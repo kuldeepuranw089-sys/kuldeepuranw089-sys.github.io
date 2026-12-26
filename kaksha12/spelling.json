@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-27",
- "version": 3,
+ "version": 4,
  "lessons": [
   {
    "lesson_id": "english_last_lesson_v2",
@@ -5616,6 +5616,11 @@
      "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_deep_water_hard.mp3",
      "duration_sec": 422,
      "size_bytes": 4224341
+    },
+    "all": {
+     "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_deep_water_all.mp3",
+     "duration_sec": 1646,
+     "size_bytes": 16464344
     }
    }
   },
