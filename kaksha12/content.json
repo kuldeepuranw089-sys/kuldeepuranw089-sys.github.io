@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -90,9 +90,9 @@
         {
           "id": "english_lost_spring",
           "title": "English - Lost Spring",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_lost_spring.mp3",
-          "duration_sec": 1577,
-          "size_bytes": 15773085
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_lost_spring_v2.mp3",
+          "duration_sec": 1897,
+          "size_bytes": 18967068
         },
         {
           "id": "english_rattrap",
