@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -74,35 +74,35 @@
       "name": "English",
       "chapters": [
         {
-          "id": "english_1",
+          "id": "english_last_lesson_v2",
           "title": "English - The Last Lesson",
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_last_lesson_v2.mp3",
           "duration_sec": 1566,
           "size_bytes": 15667672
         },
         {
-          "id": "english_deep_water",
+          "id": "english_deep_water_v2",
           "title": "English - Deep Water",
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_deep_water_v2.mp3",
           "duration_sec": 1859,
           "size_bytes": 18596627
         },
         {
-          "id": "english_lost_spring",
+          "id": "english_lost_spring_v2",
           "title": "English - Lost Spring",
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_lost_spring_v2.mp3",
           "duration_sec": 1897,
           "size_bytes": 18967068
         },
         {
-          "id": "english_rattrap",
+          "id": "english_rattrap_v2",
           "title": "English - The Rattrap",
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_rattrap_v2.mp3",
           "duration_sec": 2071,
           "size_bytes": 20715948
         },
         {
-          "id": "english_indigo",
+          "id": "english_indigo_v2",
           "title": "English - Indigo",
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_indigo_v2.mp3",
           "duration_sec": 1651,
