@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -100,6 +100,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_rattrap.mp3",
           "duration_sec": 1696,
           "size_bytes": 16963308
+        },
+        {
+          "id": "english_indigo",
+          "title": "English - Indigo",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_indigo.mp3",
+          "duration_sec": 1268,
+          "size_bytes": 12682903
         }
       ]
     }
