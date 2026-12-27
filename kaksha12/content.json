@@ -1,5 +1,5 @@
 {
-  "version": 24,
+  "version": 25,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -107,6 +107,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_indigo_v4.mp3",
           "duration_sec": 2008,
           "size_bytes": 20084124
+        },
+        {
+          "id": "english_poets_pancakes_v4",
+          "title": "English - Poets and Pancakes",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poets_pancakes_v4.mp3",
+          "duration_sec": 2143,
+          "size_bytes": 21437085
         },
         {
           "id": "english_interview_v4",
