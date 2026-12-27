@@ -1,5 +1,5 @@
 {
-  "version": 40,
+  "version": 41,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -184,6 +184,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_vistas_2_tiger_king.mp3",
           "duration_sec": 1605,
           "size_bytes": 16047165
+        },
+        {
+          "id": "english_vistas_3_journey_end_earth",
+          "title": "English Vistas 3 - Journey to the End of the Earth",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_vistas_3_journey_end_earth.mp3",
+          "duration_sec": 1664,
+          "size_bytes": 16640445
         },
         {
           "id": "english_grammar_1_tense_sva",
