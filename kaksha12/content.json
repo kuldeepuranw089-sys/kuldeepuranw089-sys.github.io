@@ -1,5 +1,5 @@
 {
-  "version": 71,
+  "version": 72,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -213,11 +213,11 @@
           "size_bytes": 9599709
         },
         {
-          "id": "english_vistas_3_journey_end_earth",
-          "title": "English Vistas 3 - Journey to the End of the Earth",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_vistas_3_journey_end_earth.mp3",
-          "duration_sec": 1664,
-          "size_bytes": 16640445
+          "id": "english_vistas3_journey_v4",
+          "title": "3. Journey to the End of the Earth (जर्नी टू द एंड ऑफ द अर्थ)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_vistas3_journey_v4.mp3",
+          "duration_sec": 1453,
+          "size_bytes": 8716557
         },
         {
           "id": "english_vistas_4_the_enemy",
