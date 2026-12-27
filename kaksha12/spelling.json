@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-27",
- "version": 8,
+ "version": 9,
  "lessons": [
   {
    "lesson_id": "english_last_lesson_v3",
@@ -11057,7 +11057,7 @@
    ]
   },
   {
-   "lesson_id": "english_indigo_v2",
+   "lesson_id": "english_indigo_v3",
    "title": "English - Indigo",
    "questions": [
     {
