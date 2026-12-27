@@ -1,5 +1,5 @@
 {
-  "version": 67,
+  "version": 68,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -157,11 +157,11 @@
           "size_bytes": 13631997
         },
         {
-          "id": "english_going_places_v2",
+          "id": "english_going_places_v4",
           "title": "8. Going Places (गोइंग प्लेसेस)",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_going_places_v2.mp3",
-          "duration_sec": 1839,
-          "size_bytes": 14709357
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_going_places_v4.mp3",
+          "duration_sec": 2014,
+          "size_bytes": 12084861
         },
         {
           "id": "english_poem1_my_mother_v2",
