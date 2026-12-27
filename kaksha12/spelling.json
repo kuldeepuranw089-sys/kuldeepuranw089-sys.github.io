@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-27",
- "version": 7,
+ "version": 8,
  "lessons": [
   {
    "lesson_id": "english_last_lesson_v3",
@@ -8309,7 +8309,7 @@
    ]
   },
   {
-   "lesson_id": "english_rattrap_v2",
+   "lesson_id": "english_rattrap_v3",
    "title": "English - The Rattrap",
    "questions": [
     {
