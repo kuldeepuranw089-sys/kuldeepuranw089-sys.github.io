@@ -1,5 +1,5 @@
 {
-  "version": 52,
+  "version": 53,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -108,11 +108,11 @@
       "name": "English",
       "chapters": [
         {
-          "id": "english_last_lesson_v4",
+          "id": "english_last_lesson_v2",
           "title": "English - The Last Lesson",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_last_lesson_v4.mp3",
-          "duration_sec": 1971,
-          "size_bytes": 19710453
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_last_lesson_v2.mp3",
+          "duration_sec": 1881,
+          "size_bytes": 18807405
         },
         {
           "id": "english_deep_water_v4",
