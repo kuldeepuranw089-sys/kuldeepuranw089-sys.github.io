@@ -1,5 +1,5 @@
 {
-  "version": 58,
+  "version": 59,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -164,25 +164,25 @@
           "size_bytes": 14709357
         },
         {
-          "id": "english_poem_1_my_mother",
-          "title": "English Poem 1 - My Mother at Sixty-six",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem_1_my_mother.mp3",
-          "duration_sec": 909,
-          "size_bytes": 9098685
+          "id": "english_poem1_my_mother_v2",
+          "title": "1. My Mother at Sixty-six (माय मदर एट सिक्सटी-सिक्स)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem1_my_mother_v2.mp3",
+          "duration_sec": 771,
+          "size_bytes": 6171885
         },
         {
-          "id": "english_poem_3_keeping_quiet",
-          "title": "English Poem 2 - Keeping Quiet",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem_3_keeping_quiet.mp3",
-          "duration_sec": 984,
-          "size_bytes": 9838365
+          "id": "english_poem2_keeping_quiet_v2",
+          "title": "2. Keeping Quiet (कीपिंग क्वाइट)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem2_keeping_quiet_v2.mp3",
+          "duration_sec": 902,
+          "size_bytes": 7215789
         },
         {
-          "id": "english_poem_4_thing_of_beauty",
-          "title": "English Poem 3 - A Thing of Beauty",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem_4_thing_of_beauty.mp3",
-          "duration_sec": 955,
-          "size_bytes": 9553965
+          "id": "english_poem3_thing_of_beauty_v2",
+          "title": "3. A Thing of Beauty (अ थिंग ऑफ ब्यूटी)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem3_thing_of_beauty_v2.mp3",
+          "duration_sec": 950,
+          "size_bytes": 7599789
         },
         {
           "id": "english_poem_5_roadside_stand",
