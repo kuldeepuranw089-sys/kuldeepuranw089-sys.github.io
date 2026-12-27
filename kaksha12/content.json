@@ -1,5 +1,5 @@
 {
-  "version": 49,
+  "version": 50,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -35,14 +35,14 @@
       "chapters": [
         {
           "id": "hindi_kaimare_mein_band_apahij",
-          "title": "Hindi - कैमरे में बंद अपाहिज (रघुवीर सहाय)",
+          "title": "Hindi - Kaimare Mein Band Apahij - Raghuvir Sahay (कैमरे में बंद अपाहिज)",
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_kaimare_mein_band_apahij.mp3",
           "duration_sec": 1519,
           "size_bytes": 15189885
         },
         {
           "id": "hindi_aatma_parichay",
-          "title": "Hindi - आत्म-परिचय (हरिवंश राय बच्चन)",
+          "title": "Hindi - Aatma Parichay - Harivansh Rai Bachchan (आत्म-परिचय)",
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_aatma_parichay.mp3",
           "duration_sec": 1536,
           "size_bytes": 15363165
