@@ -1,5 +1,5 @@
 {
-  "version": 56,
+  "version": 57,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -109,7 +109,7 @@
       "chapters": [
         {
           "id": "english_last_lesson_v2",
-          "title": "English - The Last Lesson",
+          "title": "1. The Last Lesson (द लास्ट लेसन)",
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_last_lesson_v2.mp3",
           "duration_sec": 1881,
           "size_bytes": 18807405
@@ -136,11 +136,11 @@
           "size_bytes": 17746989
         },
         {
-          "id": "english_indigo_v4",
-          "title": "English - Indigo",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_indigo_v4.mp3",
-          "duration_sec": 2008,
-          "size_bytes": 20084124
+          "id": "english_indigo_v2",
+          "title": "5. Indigo (इंडिगो)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_indigo_v2.mp3",
+          "duration_sec": 2010,
+          "size_bytes": 16083117
         },
         {
           "id": "english_poets_pancakes_v4",
