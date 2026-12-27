@@ -1,5 +1,5 @@
 {
-  "version": 70,
+  "version": 71,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -199,18 +199,18 @@
           "size_bytes": 6522141
         },
         {
-          "id": "english_vistas_1_third_level",
-          "title": "English Vistas 1 - The Third Level",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_vistas_1_third_level.mp3",
-          "duration_sec": 1347,
-          "size_bytes": 13471485
+          "id": "english_vistas1_third_level_v4",
+          "title": "1. The Third Level (द थर्ड लेवल)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_vistas1_third_level_v4.mp3",
+          "duration_sec": 1472,
+          "size_bytes": 8834637
         },
         {
-          "id": "english_vistas_2_tiger_king",
-          "title": "English Vistas 2 - The Tiger King",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_vistas_2_tiger_king.mp3",
-          "duration_sec": 1605,
-          "size_bytes": 16047165
+          "id": "english_vistas2_tiger_king_v4",
+          "title": "2. The Tiger King (द टाइगर किंग)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_vistas2_tiger_king_v4.mp3",
+          "duration_sec": 1600,
+          "size_bytes": 9599709
         },
         {
           "id": "english_vistas_3_journey_end_earth",
