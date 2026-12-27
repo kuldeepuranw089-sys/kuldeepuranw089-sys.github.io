@@ -1,5 +1,5 @@
 {
-  "version": 44,
+  "version": 46,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -212,6 +212,20 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_vistas_6_on_the_face_of_it.mp3",
           "duration_sec": 1166,
           "size_bytes": 11662845
+        },
+        {
+          "id": "english_vistas_7_memories_of_childhood",
+          "title": "English Vistas 7 - Memories of Childhood",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_vistas_7_memories_of_childhood.mp3",
+          "duration_sec": 1358,
+          "size_bytes": 13582125
+        },
+        {
+          "id": "english_vistas_8_evans_tries_o_level",
+          "title": "English Vistas 8 - Evans Tries an O-Level",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_vistas_8_evans_tries_o_level.mp3",
+          "duration_sec": 1378,
+          "size_bytes": 13776045
         },
         {
           "id": "english_grammar_1_tense_sva",
