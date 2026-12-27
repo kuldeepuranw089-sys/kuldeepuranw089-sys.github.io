@@ -1,5 +1,5 @@
 {
-  "version": 27,
+  "version": 28,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -135,6 +135,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_grammar_1_tense_sva.mp3",
           "duration_sec": 1248,
           "size_bytes": 12487485
+        },
+        {
+          "id": "english_grammar_2_voice",
+          "title": "English Grammar 2 - Voice (Active aur Passive)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_grammar_2_voice.mp3",
+          "duration_sec": 1432,
+          "size_bytes": 14330205
         }
       ]
     }
