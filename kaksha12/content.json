@@ -1,5 +1,5 @@
 {
-  "version": 50,
+  "version": 51,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -46,6 +46,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_aatma_parichay.mp3",
           "duration_sec": 1536,
           "size_bytes": 15363165
+        },
+        {
+          "id": "hindi_patang",
+          "title": "Hindi - Patang (पतंग) - Alok Dhanwa",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_patang.mp3",
+          "duration_sec": 1896,
+          "size_bytes": 18961965
         }
       ]
     },
