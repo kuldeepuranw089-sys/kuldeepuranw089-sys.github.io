@@ -1,5 +1,5 @@
 {
-  "version": 66,
+  "version": 67,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -143,11 +143,11 @@
           "size_bytes": 12495981
         },
         {
-          "id": "english_poets_pancakes_v2",
+          "id": "english_poets_pancakes_v4",
           "title": "6. Poets and Pancakes (पोएट्स एंड पैनकेक्स)",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poets_pancakes_v2.mp3",
-          "duration_sec": 1798,
-          "size_bytes": 14383149
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poets_pancakes_v4.mp3",
+          "duration_sec": 1972,
+          "size_bytes": 11836317
         },
         {
           "id": "english_the_interview_v4",
