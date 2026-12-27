@@ -1,5 +1,5 @@
 {
-  "version": 51,
+  "version": 52,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -53,6 +53,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_patang.mp3",
           "duration_sec": 1896,
           "size_bytes": 18961965
+        },
+        {
+          "id": "hindi_kavita_ke_bahane",
+          "title": "Hindi - Kavita ke Bahane (कविता के बहाने) - Kunwar Narayan",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_kavita_ke_bahane.mp3",
+          "duration_sec": 1443,
+          "size_bytes": 14433165
         }
       ]
     },
@@ -164,36 +171,29 @@
           "size_bytes": 9098685
         },
         {
-          "id": "english_poem_2_elementary_school",
-          "title": "English Poem 2 - An Elementary School Classroom in a Slum",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem_2_elementary_school.mp3",
-          "duration_sec": 864,
-          "size_bytes": 8636205
-        },
-        {
           "id": "english_poem_3_keeping_quiet",
-          "title": "English Poem 3 - Keeping Quiet",
+          "title": "English Poem 2 - Keeping Quiet",
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem_3_keeping_quiet.mp3",
           "duration_sec": 984,
           "size_bytes": 9838365
         },
         {
           "id": "english_poem_4_thing_of_beauty",
-          "title": "English Poem 4 - A Thing of Beauty",
+          "title": "English Poem 3 - A Thing of Beauty",
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem_4_thing_of_beauty.mp3",
           "duration_sec": 955,
           "size_bytes": 9553965
         },
         {
           "id": "english_poem_5_roadside_stand",
-          "title": "English Poem 5 - A Roadside Stand",
+          "title": "English Poem 4 - A Roadside Stand",
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem_5_roadside_stand.mp3",
           "duration_sec": 1161,
           "size_bytes": 11613405
         },
         {
           "id": "english_poem_3_aunt_jennifers_tigers",
-          "title": "English Poem 6 - Aunt Jennifer's Tigers",
+          "title": "English Poem 5 - Aunt Jennifer's Tigers",
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem_3_aunt_jennifers_tigers.mp3",
           "duration_sec": 842,
           "size_bytes": 8418525
@@ -227,32 +227,18 @@
           "size_bytes": 15230445
         },
         {
-          "id": "english_vistas_5_should_wizard_hit_mommy",
-          "title": "English Vistas 5 - Should Wizard Hit Mommy?",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_vistas_5_should_wizard_hit_mommy.mp3",
-          "duration_sec": 1482,
-          "size_bytes": 14820525
-        },
-        {
           "id": "english_vistas_6_on_the_face_of_it",
-          "title": "English Vistas 6 - On the Face of It",
+          "title": "English Vistas 5 - On the Face of It",
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_vistas_6_on_the_face_of_it.mp3",
           "duration_sec": 1166,
           "size_bytes": 11662845
         },
         {
           "id": "english_vistas_7_memories_of_childhood",
-          "title": "English Vistas 7 - Memories of Childhood",
+          "title": "English Vistas 6 - Memories of Childhood",
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_vistas_7_memories_of_childhood.mp3",
           "duration_sec": 1358,
           "size_bytes": 13582125
-        },
-        {
-          "id": "english_vistas_8_evans_tries_o_level",
-          "title": "English Vistas 8 - Evans Tries an O-Level",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_vistas_8_evans_tries_o_level.mp3",
-          "duration_sec": 1378,
-          "size_bytes": 13776045
         },
         {
           "id": "english_grammar_1_tense_sva",
