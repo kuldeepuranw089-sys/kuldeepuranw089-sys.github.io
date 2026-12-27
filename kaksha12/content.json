@@ -1,5 +1,5 @@
 {
-  "version": 68,
+  "version": 69,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -164,18 +164,18 @@
           "size_bytes": 12084861
         },
         {
-          "id": "english_poem1_my_mother_v2",
+          "id": "english_poem1_my_mother_v4",
           "title": "1. My Mother at Sixty-six (माय मदर एट सिक्सटी-सिक्स)",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem1_my_mother_v2.mp3",
-          "duration_sec": 771,
-          "size_bytes": 6171885
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem1_my_mother_v4.mp3",
+          "duration_sec": 880,
+          "size_bytes": 5281149
         },
         {
-          "id": "english_poem2_keeping_quiet_v2",
+          "id": "english_poem2_keeping_quiet_v4",
           "title": "2. Keeping Quiet (कीपिंग क्वाइट)",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem2_keeping_quiet_v2.mp3",
-          "duration_sec": 902,
-          "size_bytes": 7215789
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem2_keeping_quiet_v4.mp3",
+          "duration_sec": 1044,
+          "size_bytes": 6266973
         },
         {
           "id": "english_poem3_thing_of_beauty_v2",
