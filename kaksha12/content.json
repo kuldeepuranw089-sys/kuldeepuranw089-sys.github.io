@@ -1,5 +1,5 @@
 {
-  "version": 42,
+  "version": 43,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -198,6 +198,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_vistas_4_the_enemy.mp3",
           "duration_sec": 1523,
           "size_bytes": 15230445
+        },
+        {
+          "id": "english_vistas_5_should_wizard_hit_mommy",
+          "title": "English Vistas 5 - Should Wizard Hit Mommy?",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_vistas_5_should_wizard_hit_mommy.mp3",
+          "duration_sec": 1482,
+          "size_bytes": 14820525
         },
         {
           "id": "english_grammar_1_tense_sva",
