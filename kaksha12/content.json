@@ -1,5 +1,5 @@
 {
-  "version": 47,
+  "version": 48,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -26,6 +26,19 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_3.mp3",
           "duration_sec": 1954,
           "size_bytes": 19543005
+        }
+      ]
+    },
+    {
+      "id": "hindi_kavya",
+      "name": "Hindi Kavya - Aaroh Bhag 2",
+      "chapters": [
+        {
+          "id": "hindi_kaimare_mein_band_apahij",
+          "title": "Hindi - कैमरे में बंद अपाहिज (रघुवीर सहाय)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_kaimare_mein_band_apahij.mp3",
+          "duration_sec": 1519,
+          "size_bytes": 15189885
         }
       ]
     },
