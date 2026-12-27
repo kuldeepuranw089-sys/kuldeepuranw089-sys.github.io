@@ -1,5 +1,5 @@
 {
-  "version": 39,
+  "version": 40,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -177,6 +177,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_vistas_1_third_level.mp3",
           "duration_sec": 1347,
           "size_bytes": 13471485
+        },
+        {
+          "id": "english_vistas_2_tiger_king",
+          "title": "English Vistas 2 - The Tiger King",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_vistas_2_tiger_king.mp3",
+          "duration_sec": 1605,
+          "size_bytes": 16047165
         },
         {
           "id": "english_grammar_1_tense_sva",
