@@ -1,5 +1,5 @@
 {
-  "version": 57,
+  "version": 58,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -143,25 +143,25 @@
           "size_bytes": 16083117
         },
         {
-          "id": "english_poets_pancakes_v4",
-          "title": "English - Poets and Pancakes",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poets_pancakes_v4.mp3",
-          "duration_sec": 2143,
-          "size_bytes": 21437085
+          "id": "english_poets_pancakes_v2",
+          "title": "6. Poets and Pancakes (पोएट्स एंड पैनकेक्स)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poets_pancakes_v2.mp3",
+          "duration_sec": 1798,
+          "size_bytes": 14383149
         },
         {
-          "id": "english_interview_v4",
-          "title": "English - The Interview",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_interview_v4.mp3",
-          "duration_sec": 1706,
-          "size_bytes": 17065005
+          "id": "english_the_interview_v2",
+          "title": "7. The Interview (द इंटरव्यू)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_the_interview_v2.mp3",
+          "duration_sec": 2089,
+          "size_bytes": 16712877
         },
         {
-          "id": "english_going_places_v4",
-          "title": "English - Going Places",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_going_places_v4.mp3",
-          "duration_sec": 1729,
-          "size_bytes": 17298285
+          "id": "english_going_places_v2",
+          "title": "8. Going Places (गोइंग प्लेसेस)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_going_places_v2.mp3",
+          "duration_sec": 1839,
+          "size_bytes": 14709357
         },
         {
           "id": "english_poem_1_my_mother",
