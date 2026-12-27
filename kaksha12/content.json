@@ -1,5 +1,5 @@
 {
-  "version": 35,
+  "version": 36,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -142,6 +142,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem_2_elementary_school.mp3",
           "duration_sec": 864,
           "size_bytes": 8636205
+        },
+        {
+          "id": "english_poem_3_keeping_quiet",
+          "title": "English Poem 3 - Keeping Quiet",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem_3_keeping_quiet.mp3",
+          "duration_sec": 984,
+          "size_bytes": 9838365
         },
         {
           "id": "english_poem_3_aunt_jennifers_tigers",
