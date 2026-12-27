@@ -1,5 +1,5 @@
 {
-  "version": 32,
+  "version": 33,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -135,6 +135,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem_1_my_mother.mp3",
           "duration_sec": 909,
           "size_bytes": 9098685
+        },
+        {
+          "id": "english_poem_2_elementary_school",
+          "title": "English Poem 2 - An Elementary School Classroom in a Slum",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem_2_elementary_school.mp3",
+          "duration_sec": 864,
+          "size_bytes": 8636205
         },
         {
           "id": "english_grammar_1_tense_sva",
