@@ -1,5 +1,5 @@
 {
-  "version": 59,
+  "version": 60,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -185,18 +185,18 @@
           "size_bytes": 7599789
         },
         {
-          "id": "english_poem_5_roadside_stand",
-          "title": "English Poem 4 - A Roadside Stand",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem_5_roadside_stand.mp3",
-          "duration_sec": 1161,
-          "size_bytes": 11613405
+          "id": "english_poem4_roadside_stand_v2",
+          "title": "4. A Roadside Stand (अ रोडसाइड स्टैंड)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem4_roadside_stand_v2.mp3",
+          "duration_sec": 976,
+          "size_bytes": 7808493
         },
         {
-          "id": "english_poem_3_aunt_jennifers_tigers",
-          "title": "English Poem 5 - Aunt Jennifer's Tigers",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem_3_aunt_jennifers_tigers.mp3",
-          "duration_sec": 842,
-          "size_bytes": 8418525
+          "id": "english_poem5_aunt_jennifers_tigers_v2",
+          "title": "5. Aunt Jennifer's Tigers (आंट जेनिफर टाइगर्स)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem5_aunt_jennifers_tigers_v2.mp3",
+          "duration_sec": 984,
+          "size_bytes": 7873773
         },
         {
           "id": "english_vistas_1_third_level",
