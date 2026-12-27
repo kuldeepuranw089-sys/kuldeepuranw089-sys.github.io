@@ -1,5 +1,5 @@
 {
-  "version": 43,
+  "version": 44,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -205,6 +205,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_vistas_5_should_wizard_hit_mommy.mp3",
           "duration_sec": 1482,
           "size_bytes": 14820525
+        },
+        {
+          "id": "english_vistas_6_on_the_face_of_it",
+          "title": "English Vistas 6 - On the Face of It",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_vistas_6_on_the_face_of_it.mp3",
+          "duration_sec": 1166,
+          "size_bytes": 11662845
         },
         {
           "id": "english_grammar_1_tense_sva",
