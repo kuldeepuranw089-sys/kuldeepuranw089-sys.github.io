@@ -1,5 +1,5 @@
 {
-  "version": 61,
+  "version": 62,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -108,11 +108,11 @@
       "name": "English",
       "chapters": [
         {
-          "id": "english_last_lesson_v3",
+          "id": "english_last_lesson_v4",
           "title": "1. The Last Lesson (द लास्ट लेसन)",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_last_lesson_v3.mp3",
-          "duration_sec": 2757,
-          "size_bytes": 16540797
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_last_lesson_v4.mp3",
+          "duration_sec": 1450,
+          "size_bytes": 8700861
         },
         {
           "id": "english_lost_spring_v2",
