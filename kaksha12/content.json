@@ -1,5 +1,5 @@
 {
-  "version": 69,
+  "version": 70,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -178,25 +178,25 @@
           "size_bytes": 6266973
         },
         {
-          "id": "english_poem3_thing_of_beauty_v2",
+          "id": "english_poem3_thing_of_beauty_v4",
           "title": "3. A Thing of Beauty (अ थिंग ऑफ ब्यूटी)",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem3_thing_of_beauty_v2.mp3",
-          "duration_sec": 950,
-          "size_bytes": 7599789
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem3_thing_of_beauty_v4.mp3",
+          "duration_sec": 1055,
+          "size_bytes": 6328461
         },
         {
-          "id": "english_poem4_roadside_stand_v2",
+          "id": "english_poem4_roadside_stand_v4",
           "title": "4. A Roadside Stand (अ रोडसाइड स्टैंड)",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem4_roadside_stand_v2.mp3",
-          "duration_sec": 976,
-          "size_bytes": 7808493
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem4_roadside_stand_v4.mp3",
+          "duration_sec": 1083,
+          "size_bytes": 6501549
         },
         {
-          "id": "english_poem5_aunt_jennifers_tigers_v2",
+          "id": "english_poem5_aunt_jennifers_tigers_v4",
           "title": "5. Aunt Jennifer's Tigers (आंट जेनिफर टाइगर्स)",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem5_aunt_jennifers_tigers_v2.mp3",
-          "duration_sec": 984,
-          "size_bytes": 7873773
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem5_aunt_jennifers_tigers_v4.mp3",
+          "duration_sec": 1087,
+          "size_bytes": 6522141
         },
         {
           "id": "english_vistas_1_third_level",
