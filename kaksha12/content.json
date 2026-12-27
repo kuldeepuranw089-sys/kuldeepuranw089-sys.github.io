@@ -1,5 +1,5 @@
 {
-  "version": 63,
+  "version": 64,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -115,18 +115,18 @@
           "size_bytes": 8700861
         },
         {
-          "id": "english_lost_spring_v2",
+          "id": "english_lost_spring_v4",
           "title": "2. Lost Spring (लॉस्ट स्प्रिंग)",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_lost_spring_v2.mp3",
-          "duration_sec": 1989,
-          "size_bytes": 15913389
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_lost_spring_v4.mp3",
+          "duration_sec": 2157,
+          "size_bytes": 12941229
         },
         {
-          "id": "english_deep_water_v2",
+          "id": "english_deep_water_v4",
           "title": "3. Deep Water (डीप वाटर)",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_deep_water_v2.mp3",
-          "duration_sec": 1802,
-          "size_bytes": 14417517
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_deep_water_v4.mp3",
+          "duration_sec": 1997,
+          "size_bytes": 11986509
         },
         {
           "id": "english_rattrap_v4",
