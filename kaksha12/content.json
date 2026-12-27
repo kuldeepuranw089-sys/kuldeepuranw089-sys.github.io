@@ -1,5 +1,5 @@
 {
-  "version": 38,
+  "version": 39,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -170,6 +170,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem_3_aunt_jennifers_tigers.mp3",
           "duration_sec": 842,
           "size_bytes": 8418525
+        },
+        {
+          "id": "english_vistas_1_third_level",
+          "title": "English Vistas 1 - The Third Level",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_vistas_1_third_level.mp3",
+          "duration_sec": 1347,
+          "size_bytes": 13471485
         },
         {
           "id": "english_grammar_1_tense_sva",
