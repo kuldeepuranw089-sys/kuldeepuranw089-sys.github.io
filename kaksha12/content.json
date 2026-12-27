@@ -1,5 +1,5 @@
 {
-  "version": 36,
+  "version": 37,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -149,6 +149,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem_3_keeping_quiet.mp3",
           "duration_sec": 984,
           "size_bytes": 9838365
+        },
+        {
+          "id": "english_poem_4_thing_of_beauty",
+          "title": "English Poem 4 - A Thing of Beauty",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem_4_thing_of_beauty.mp3",
+          "duration_sec": 955,
+          "size_bytes": 9553965
         },
         {
           "id": "english_poem_3_aunt_jennifers_tigers",
