@@ -1,5 +1,5 @@
 {
-  "version": 46,
+  "version": 47,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -256,11 +256,11 @@
           "size_bytes": 14508525
         },
         {
-          "id": "english_writing_section",
+          "id": "english_writing_section_v2",
           "title": "English Writing - Notice, Advertisement, Letter, Article aur Report",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_writing_section.mp3",
-          "duration_sec": 1472,
-          "size_bytes": 14722365
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_writing_section_v2.mp3",
+          "duration_sec": 2575,
+          "size_bytes": 25754685
         }
       ]
     }
