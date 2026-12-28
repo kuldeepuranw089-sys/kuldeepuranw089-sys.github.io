@@ -1,5 +1,5 @@
 {
-  "version": 124,
+  "version": 126,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -578,11 +578,32 @@
           "size_bytes": 5859021
         },
         {
-          "id": "english_writing_section_v2",
-          "title": "English Writing - Notice, Advertisement, Letter, Article aur Report",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_writing_section_v2.mp3",
-          "duration_sec": 1446,
-          "size_bytes": 8679405
+          "id": "eng-writing-1",
+          "title": "English Writing 1 - Notice aur Letter (सूचना और पत्र)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_writing1_notice_letter.mp3",
+          "duration_sec": 930,
+          "size_bytes": 4648677
+        },
+        {
+          "id": "eng-writing-2",
+          "title": "English Writing 2 - Advertisement aur Invitation (विज्ञापन और निमंत्रण)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_writing2_ad_invitation.mp3",
+          "duration_sec": 870,
+          "size_bytes": 4353957
+        },
+        {
+          "id": "eng-writing-3",
+          "title": "English Writing 3 - Article (लेख)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_writing3_article.mp3",
+          "duration_sec": 603,
+          "size_bytes": 3016317
+        },
+        {
+          "id": "eng-writing-4",
+          "title": "English Writing 4 - Report aur Speech (रिपोर्ट और भाषण)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_writing4_report_speech.mp3",
+          "duration_sec": 605,
+          "size_bytes": 3027477
         }
       ]
     }
