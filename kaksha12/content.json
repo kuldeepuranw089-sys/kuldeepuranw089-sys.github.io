@@ -1,5 +1,5 @@
 {
-  "version": 129,
+  "version": 130,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -624,6 +624,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_abhyas2_raja_kisan_nagar.mp3",
           "duration_sec": 643,
           "size_bytes": 3215157
+        },
+        {
+          "id": "itihaas-abhyas-3",
+          "title": "Itihaas — Abhyas 3: Bandhutva, Jati tatha Varg, 12 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_abhyas3_bandhutva_jati_varg.mp3",
+          "duration_sec": 609,
+          "size_bytes": 3047757
         }
       ]
     }
