@@ -1,5 +1,5 @@
 {
-  "version": 110,
+  "version": 112,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -152,6 +152,27 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch18_bhag1_vividh_prashn.mp3",
           "duration_sec": 2727,
           "size_bytes": 13635357
+        },
+        {
+          "id": "hindi_ch18_bhag2_vividh_prashn",
+          "title": "18. Kavya Khand - Vividh Prashnottar, Bhag 2 (काव्य खंड - विविध प्रश्नोत्तर, भाग 2)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch18_bhag2_vividh_prashn.mp3",
+          "duration_sec": 3330,
+          "size_bytes": 16650957
+        },
+        {
+          "id": "hindi_ch19_bazaar_darshan",
+          "title": "19. Bazaar Darshan - Jainendra Kumar (बाजार दर्शन)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch19_bazaar_darshan.mp3",
+          "duration_sec": 3006,
+          "size_bytes": 15030117
+        },
+        {
+          "id": "hindi_ch20_kaale_megha",
+          "title": "20. Kaale Megha Paani De - Dharmvir Bharati (काले मेघा पानी दे)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch20_kaale_megha.mp3",
+          "duration_sec": 2214,
+          "size_bytes": 11069157
         }
       ]
     },
