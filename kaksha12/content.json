@@ -1,5 +1,5 @@
 {
-  "version": 88,
+  "version": 89,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -156,6 +156,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_ch4_antarrashtriya_sangathan.mp3",
           "duration_sec": 2254,
           "size_bytes": 13522125
+        },
+        {
+          "id": "rajniti_ch5_suraksha",
+          "title": "5. Samkalin Vishwa mein Suraksha (समकालीन विश्व में सुरक्षा)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_ch5_suraksha.mp3",
+          "duration_sec": 1836,
+          "size_bytes": 9179157
         }
       ]
     },
