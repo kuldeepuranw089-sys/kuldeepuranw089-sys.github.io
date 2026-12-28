@@ -1,5 +1,5 @@
 {
-  "version": 87,
+  "version": 88,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -108,6 +108,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_ch1_harappa.mp3",
           "duration_sec": 3635,
           "size_bytes": 18176877
+        },
+        {
+          "id": "itihaas_ch2_raja_kisan_nagar",
+          "title": "2. Raja, Kisan aur Nagar (राजा, किसान और नगर)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_ch2_raja_kisan_nagar.mp3",
+          "duration_sec": 3373,
+          "size_bytes": 16863717
         }
       ]
     },
