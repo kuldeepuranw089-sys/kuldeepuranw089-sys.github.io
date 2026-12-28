@@ -1,5 +1,5 @@
 {
-  "version": 107,
+  "version": 108,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -110,6 +110,20 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch12_badalrag.mp3",
           "duration_sec": 2525,
           "size_bytes": 12624117
+        },
+        {
+          "id": "hindi_ch13_kavitavali",
+          "title": "13. Kavitavali - Tulsidas (कवितावली)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch13_kavitavali.mp3",
+          "duration_sec": 2396,
+          "size_bytes": 11980677
+        },
+        {
+          "id": "hindi_ch14_lakshman_murchchha",
+          "title": "14. Lakshman-Murchchha aur Ram ka Vilap - Tulsidas (लक्ष्मण-मूर्च्छा और राम का विलाप)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch14_lakshman_murchchha.mp3",
+          "duration_sec": 2290,
+          "size_bytes": 11448957
         }
       ]
     },
