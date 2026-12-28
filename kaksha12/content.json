@@ -1,5 +1,5 @@
 {
-  "version": 78,
+  "version": 79,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -235,10 +235,10 @@
         },
         {
           "id": "english_vistas_7_memories_of_childhood",
-          "title": "English Vistas 6 - Memories of Childhood",
+          "title": "6. Memories of Childhood (मेमोरीज ऑफ चाइल्डहुड)",
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_vistas_7_memories_of_childhood.mp3",
-          "duration_sec": 1358,
-          "size_bytes": 13582125
+          "duration_sec": 1489,
+          "size_bytes": 8935005
         },
         {
           "id": "english_grammar_1_tense_sva",
