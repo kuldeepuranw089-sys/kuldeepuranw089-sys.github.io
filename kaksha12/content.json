@@ -1,5 +1,5 @@
 {
-  "version": 138,
+  "version": 139,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -764,6 +764,34 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_abhyas9_ek_dal.mp3",
           "duration_sec": 181,
           "size_bytes": 904677
+        },
+        {
+          "id": "rajniti-abhyas-10",
+          "title": "Rajniti — Abhyas 10: Niyojit Vikas ki Rajneeti, 3 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_abhyas10_niyojit_vikas.mp3",
+          "duration_sec": 137,
+          "size_bytes": 683877
+        },
+        {
+          "id": "rajniti-abhyas-11",
+          "title": "Rajniti — Abhyas 11: Bharat ke Videsh Sambandh, 6 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_abhyas11_videsh_sambandh.mp3",
+          "duration_sec": 278,
+          "size_bytes": 1390557
+        },
+        {
+          "id": "rajniti-abhyas-12",
+          "title": "Rajniti — Abhyas 12: Kangres Pranali, 5 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_abhyas12_kangres_pranali.mp3",
+          "duration_sec": 233,
+          "size_bytes": 1163877
+        },
+        {
+          "id": "rajniti-abhyas-13",
+          "title": "Rajniti — Abhyas 13: Loktantrik Vyavastha ka Sankat, 5 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_abhyas13_loktantrik_sankat.mp3",
+          "duration_sec": 236,
+          "size_bytes": 1182357
         }
       ]
     }
