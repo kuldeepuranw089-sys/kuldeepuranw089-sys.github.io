@@ -1,5 +1,5 @@
 {
-  "version": 142,
+  "version": 143,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -834,6 +834,20 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas4_aatmaparichay.mp3",
           "duration_sec": 409,
           "size_bytes": 2043357
+        },
+        {
+          "id": "hindi-abhyas-5",
+          "title": "Hindi — Abhyas 5: Din Jaldi-Jaldi Dhalta Hai, 12 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas5_din_jaldi.mp3",
+          "duration_sec": 324,
+          "size_bytes": 1618077
+        },
+        {
+          "id": "hindi-abhyas-6",
+          "title": "Hindi — Abhyas 6: Patang (Alok Dhanwa), 12 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas6_patang.mp3",
+          "duration_sec": 374,
+          "size_bytes": 1872357
         }
       ]
     }
