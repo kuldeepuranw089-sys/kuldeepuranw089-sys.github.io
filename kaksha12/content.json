@@ -1,5 +1,5 @@
 {
-  "version": 74,
+  "version": 75,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -206,11 +206,11 @@
           "size_bytes": 8531373
         },
         {
-          "id": "english_vistas2_tiger_king_v4",
+          "id": "english_vistas2_tiger_king_v5",
           "title": "2. The Tiger King (द टाइगर किंग)",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_vistas2_tiger_king_v4.mp3",
-          "duration_sec": 1600,
-          "size_bytes": 9599709
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_vistas2_tiger_king_v5.mp3",
+          "duration_sec": 1450,
+          "size_bytes": 8702013
         },
         {
           "id": "english_vistas3_journey_v4",
