@@ -1,5 +1,5 @@
 {
-  "version": 109,
+  "version": 110,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -138,6 +138,20 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch16_chhota_mera_khet.mp3",
           "duration_sec": 2403,
           "size_bytes": 12015357
+        },
+        {
+          "id": "hindi_ch17_bagulon_ke_pankh",
+          "title": "17. Bagulon ke Pankh (बगुलों के पंख)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch17_bagulon_ke_pankh.mp3",
+          "duration_sec": 981,
+          "size_bytes": 4909077
+        },
+        {
+          "id": "hindi_ch18_bhag1_vividh_prashn",
+          "title": "18. Kavya Khand - Vividh Prashnottar, Bhag 1 (काव्य खंड - विविध प्रश्नोत्तर, भाग 1)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch18_bhag1_vividh_prashn.mp3",
+          "duration_sec": 2727,
+          "size_bytes": 13635357
         }
       ]
     },
