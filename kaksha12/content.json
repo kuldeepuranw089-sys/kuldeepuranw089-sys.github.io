@@ -1,5 +1,5 @@
 {
-  "version": 121,
+  "version": 122,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -270,6 +270,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_ch9_upniveshvad_dehaat.mp3",
           "duration_sec": 3321,
           "size_bytes": 16603677
+        },
+        {
+          "id": "itihaas-ch10",
+          "title": "10. Vidrohi aur Rajya - 1857 ka Aandolan (विद्रोही और राज्य - 1857 का आंदोलन)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_ch10_vidrohi_rajya_1857.mp3",
+          "duration_sec": 2845,
+          "size_bytes": 14227677
         }
       ]
     },
