@@ -1,5 +1,5 @@
 {
-  "version": 168,
+  "version": 169,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -1058,6 +1058,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_abhyas_prose5.mp3",
           "duration_sec": 606,
           "size_bytes": 3029757
+        },
+        {
+          "id": "english-abhyas-prose6",
+          "title": "English — Abhyas: Poets and Pancakes (12 Prashn)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_abhyas_prose6.mp3",
+          "duration_sec": 712,
+          "size_bytes": 3562077
         }
       ]
     }
