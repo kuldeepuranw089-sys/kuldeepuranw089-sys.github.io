@@ -1,5 +1,5 @@
 {
-  "version": 156,
+  "version": 157,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -960,6 +960,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas22_shirish_ke_phool.mp3",
           "duration_sec": 276,
           "size_bytes": 1380117
+        },
+        {
+          "id": "hindi-abhyas-23",
+          "title": "Hindi — Abhyas 23: Shram Vibhajan aur Jati Pratha (Ambedkar)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas23_shram_vibhajan.mp3",
+          "duration_sec": 299,
+          "size_bytes": 1497717
         }
       ]
     }
