@@ -1,5 +1,5 @@
 {
-  "version": 82,
+  "version": 83,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -94,6 +94,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_3.mp3",
           "duration_sec": 2048,
           "size_bytes": 20484045
+        },
+        {
+          "id": "itihaas_ch1_harappa",
+          "title": "1. Eent, Manke tatha Asthiyan - Harappa Sabhyata (ईंटें, मनके तथा अस्थियाँ - हड़प्पा सभ्यता)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_ch1_harappa.mp3",
+          "duration_sec": 3635,
+          "size_bytes": 18176877
         }
       ]
     },
