@@ -1,5 +1,5 @@
 {
-  "version": 144,
+  "version": 145,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -855,6 +855,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas7_kavita_ke_bahane.mp3",
           "duration_sec": 408,
           "size_bytes": 2041077
+        },
+        {
+          "id": "hindi-abhyas-8",
+          "title": "Hindi — Abhyas 8: Baat Seedhi Thi Par (Kunwar Narayan), 12 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas8_baat_seedhi_thi.mp3",
+          "duration_sec": 370,
+          "size_bytes": 1850757
         }
       ]
     }
