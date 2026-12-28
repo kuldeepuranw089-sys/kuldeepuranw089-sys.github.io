@@ -1,5 +1,5 @@
 {
-  "version": 120,
+  "version": 121,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -263,6 +263,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_ch8_kisan_jamindar_rajya.mp3",
           "duration_sec": 3636,
           "size_bytes": 18180117
+        },
+        {
+          "id": "itihaas-ch9",
+          "title": "9. Upniveshvad aur Dehaat (उपनिवेशवाद और देहात)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_ch9_upniveshvad_dehaat.mp3",
+          "duration_sec": 3321,
+          "size_bytes": 16603677
         }
       ]
     },
