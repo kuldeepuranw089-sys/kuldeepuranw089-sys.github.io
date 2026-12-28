@@ -1,5 +1,5 @@
 {
-  "version": 137,
+  "version": 138,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -736,6 +736,27 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_abhyas5_suraksha.mp3",
           "duration_sec": 299,
           "size_bytes": 1494717
+        },
+        {
+          "id": "rajniti-abhyas-6",
+          "title": "Rajniti — Abhyas 6: Paryavaran aur Prakritik Sansadhan, 7 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_abhyas6_paryavaran_sansadhan.mp3",
+          "duration_sec": 309,
+          "size_bytes": 1545117
+        },
+        {
+          "id": "rajniti-abhyas-7",
+          "title": "Rajniti — Abhyas 7: Vaishvikaran, 5 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_abhyas7_vaishvikaran.mp3",
+          "duration_sec": 237,
+          "size_bytes": 1187757
+        },
+        {
+          "id": "rajniti-abhyas-8",
+          "title": "Rajniti — Abhyas 8: Rashtra Nirman ki Chunautiyan, 5 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_abhyas8_rashtra_nirman.mp3",
+          "duration_sec": 233,
+          "size_bytes": 1167477
         },
         {
           "id": "rajniti-abhyas-9",
