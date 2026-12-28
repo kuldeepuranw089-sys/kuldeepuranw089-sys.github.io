@@ -1,5 +1,5 @@
 {
-  "version": 96,
+  "version": 97,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -212,6 +212,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_ch11_videsh_sambandh.mp3",
           "duration_sec": 1783,
           "size_bytes": 8914077
+        },
+        {
+          "id": "rajniti_ch12_kangres_pranali",
+          "title": "12. Kangres Pranali (कांग्रेस प्रणाली)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_ch12_kangres_pranali.mp3",
+          "duration_sec": 1708,
+          "size_bytes": 8542317
         }
       ]
     },
