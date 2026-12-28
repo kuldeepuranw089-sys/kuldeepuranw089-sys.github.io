@@ -1,5 +1,5 @@
 {
-  "version": 130,
+  "version": 131,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -631,6 +631,20 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_abhyas3_bandhutva_jati_varg.mp3",
           "duration_sec": 609,
           "size_bytes": 3047757
+        },
+        {
+          "id": "itihaas-abhyas-4",
+          "title": "Itihaas — Abhyas 4: Vicharak, Vishwas aur Imaratein, 12 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_abhyas4_vicharak_vishwas.mp3",
+          "duration_sec": 654,
+          "size_bytes": 3270957
+        },
+        {
+          "id": "itihaas-abhyas-5",
+          "title": "Itihaas — Abhyas 5: Yatriyon ke Nazariye, 12 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_abhyas5_yatriyon_nazariye.mp3",
+          "duration_sec": 689,
+          "size_bytes": 3446877
         }
       ]
     }
