@@ -1,5 +1,5 @@
 {
-  "version": 84,
+  "version": 85,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -33,6 +33,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch1_apathit_ansh.mp3",
           "duration_sec": 3554,
           "size_bytes": 17770677
+        },
+        {
+          "id": "hindi_ch2_apathit_kavyaansh",
+          "title": "2. Apathit Ansh - Kavyaansh (अपठित अंश - काव्यांश)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch2_apathit_kavyaansh.mp3",
+          "duration_sec": 2311,
+          "size_bytes": 11553717
         }
       ]
     },
