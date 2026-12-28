@@ -1,5 +1,5 @@
 {
-  "version": 94,
+  "version": 95,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -198,6 +198,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_ch9_ek_dal.mp3",
           "duration_sec": 1739,
           "size_bytes": 8694117
+        },
+        {
+          "id": "rajniti_ch10_niyojit_vikas",
+          "title": "10. Niyojit Vikas ki Rajneeti (नियोजित विकास की राजनीति)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_ch10_niyojit_vikas.mp3",
+          "duration_sec": 1770,
+          "size_bytes": 8849877
         }
       ]
     },
