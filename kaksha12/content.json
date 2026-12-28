@@ -1,5 +1,5 @@
 {
-  "version": 131,
+  "version": 132,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -645,6 +645,27 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_abhyas5_yatriyon_nazariye.mp3",
           "duration_sec": 689,
           "size_bytes": 3446877
+        },
+        {
+          "id": "itihaas-abhyas-6",
+          "title": "Itihaas — Abhyas 6: Bhakti-Sufi Paramparayein, 2 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_abhyas6_bhakti_sufi.mp3",
+          "duration_sec": 115,
+          "size_bytes": 577317
+        },
+        {
+          "id": "itihaas-abhyas-7",
+          "title": "Itihaas — Abhyas 7: Vijayanagar, 2 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_abhyas7_vijayanagar.mp3",
+          "duration_sec": 106,
+          "size_bytes": 532317
+        },
+        {
+          "id": "itihaas-abhyas-8",
+          "title": "Itihaas — Abhyas 8: Kisan, Jamindar aur Rajya, 12 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_abhyas8_kisan_jamindar_rajya.mp3",
+          "duration_sec": 611,
+          "size_bytes": 3056157
         }
       ]
     }
