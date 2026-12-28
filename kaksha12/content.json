@@ -1,5 +1,5 @@
 {
-  "version": 173,
+  "version": 174,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -1121,6 +1121,20 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_abhyas_vistas1.mp3",
           "duration_sec": 562,
           "size_bytes": 2811717
+        },
+        {
+          "id": "english-abhyas-vistas2",
+          "title": "English — Abhyas: The Tiger King",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_abhyas_vistas2.mp3",
+          "duration_sec": 566,
+          "size_bytes": 2834517
+        },
+        {
+          "id": "english-abhyas-vistas3",
+          "title": "English — Abhyas: Journey to the End of the Earth",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_abhyas_vistas3.mp3",
+          "duration_sec": 576,
+          "size_bytes": 2881077
         }
       ]
     }
