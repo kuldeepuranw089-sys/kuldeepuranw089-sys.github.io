@@ -1,5 +1,5 @@
 {
-  "version": 86,
+  "version": 87,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -135,6 +135,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_ch2_satta_kendra.mp3",
           "duration_sec": 1820,
           "size_bytes": 9102957
+        },
+        {
+          "id": "rajniti_ch3_dakshin_eshiya",
+          "title": "3. Samkalin Dakshin Eshiya (समकालीन दक्षिण एशिया)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_ch3_dakshin_eshiya.mp3",
+          "duration_sec": 1898,
+          "size_bytes": 9488517
         },
         {
           "id": "rajniti_ch4_antarrashtriya_sangathan",
