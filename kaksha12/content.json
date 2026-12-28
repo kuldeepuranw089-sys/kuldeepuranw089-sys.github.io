@@ -1,5 +1,5 @@
 {
-  "version": 151,
+  "version": 152,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -911,6 +911,20 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas15_rubaiyan.mp3",
           "duration_sec": 332,
           "size_bytes": 1664277
+        },
+        {
+          "id": "hindi-abhyas-16",
+          "title": "Hindi — Abhyas 16: Chhota Mera Khet (Umashankar Joshi)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas16_chhota_mera_khet.mp3",
+          "duration_sec": 322,
+          "size_bytes": 1613517
+        },
+        {
+          "id": "hindi-abhyas-17",
+          "title": "Hindi — Abhyas 17: Bagulon ke Pankh",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas17_bagulon_ke_pankh.mp3",
+          "duration_sec": 117,
+          "size_bytes": 586557
         }
       ]
     }
