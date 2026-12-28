@@ -1,5 +1,5 @@
 {
-  "version": 83,
+  "version": 84,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -114,6 +114,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_1.mp3",
           "duration_sec": 1760,
           "size_bytes": 17603685
+        },
+        {
+          "id": "rajniti_ch1_sheet_yuddh",
+          "title": "1. Sheet Yuddh ka Daur (शीतयुद्ध का दौर)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_ch1_sheet_yuddh.mp3",
+          "duration_sec": 1733,
+          "size_bytes": 8668917
         },
         {
           "id": "rajniti_ch4_antarrashtriya_sangathan",
