@@ -1,5 +1,5 @@
 {
-  "version": 108,
+  "version": 109,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -124,6 +124,20 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch14_lakshman_murchchha.mp3",
           "duration_sec": 2290,
           "size_bytes": 11448957
+        },
+        {
+          "id": "hindi_ch15_rubaiyan",
+          "title": "15. Rubaiyan - Firaq Gorakhpuri (रुबाइयाँ)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch15_rubaiyan.mp3",
+          "duration_sec": 2425,
+          "size_bytes": 12123117
+        },
+        {
+          "id": "hindi_ch16_chhota_mera_khet",
+          "title": "16. Chhota Mera Khet - Umashankar Joshi (छोटा मेरा खेत)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch16_chhota_mera_khet.mp3",
+          "duration_sec": 2403,
+          "size_bytes": 12015357
         }
       ]
     },
