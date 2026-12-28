@@ -1,5 +1,5 @@
 {
-  "version": 103,
+  "version": 104,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -68,6 +68,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch6_patang.mp3",
           "duration_sec": 2304,
           "size_bytes": 11519757
+        },
+        {
+          "id": "hindi_ch7_kavita_ke_bahane",
+          "title": "7. Kavita ke Bahane - Kunwar Narayan (कविता के बहाने)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch7_kavita_ke_bahane.mp3",
+          "duration_sec": 2536,
+          "size_bytes": 12680157
         }
       ]
     },
@@ -150,6 +157,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_ch3_bandhutva_jati_varg.mp3",
           "duration_sec": 3145,
           "size_bytes": 15726477
+        },
+        {
+          "id": "itihaas_ch4_vicharak_vishwas",
+          "title": "4. Vicharak, Vishwas aur Imaratein (विचारक, विश्वास और इमारतें)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_ch4_vicharak_vishwas.mp3",
+          "duration_sec": 3214,
+          "size_bytes": 16072557
         }
       ]
     },
