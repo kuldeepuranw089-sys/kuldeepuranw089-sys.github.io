@@ -1,5 +1,5 @@
 {
-  "version": 170,
+  "version": 171,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -1079,6 +1079,20 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_abhyas_prose8.mp3",
           "duration_sec": 555,
           "size_bytes": 2774877
+        },
+        {
+          "id": "english-abhyas-poem1",
+          "title": "English — Abhyas: My Mother at Sixty-six (12 Prashn)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_abhyas_poem1.mp3",
+          "duration_sec": 549,
+          "size_bytes": 2749077
+        },
+        {
+          "id": "english-abhyas-poem2",
+          "title": "English — Abhyas: An Elementary School Classroom in a Slum (12 Prashn)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_abhyas_poem2.mp3",
+          "duration_sec": 567,
+          "size_bytes": 2837157
         }
       ]
     }
