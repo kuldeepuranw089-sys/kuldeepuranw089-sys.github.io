@@ -1,5 +1,5 @@
 {
-  "version": 116,
+  "version": 117,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -297,6 +297,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_ch5_yatriyon_nazariye.mp3",
           "duration_sec": 2853,
           "size_bytes": 14266077
+        },
+        {
+          "id": "itihaas-ch6",
+          "title": "6. Bhakti Sufi Paramparayen (भक्ति सूफी परंपराएँ)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_ch6_bhakti_sufi.mp3",
+          "duration_sec": 1964,
+          "size_bytes": 9820077
         }
       ]
     },
