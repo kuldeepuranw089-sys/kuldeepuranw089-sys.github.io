@@ -1,5 +1,5 @@
 {
-  "version": 145,
+  "version": 146,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -862,6 +862,20 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas8_baat_seedhi_thi.mp3",
           "duration_sec": 370,
           "size_bytes": 1850757
+        },
+        {
+          "id": "hindi-abhyas-9",
+          "title": "Hindi — Abhyas 9: Kaimare mein Band Apahij (Raghuvir Sahay), 10 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas9_kaimare_band_apahij.mp3",
+          "duration_sec": 339,
+          "size_bytes": 1698957
+        },
+        {
+          "id": "hindi-abhyas-10",
+          "title": "Hindi — Abhyas 10: Saharsh Swikara Hai (Muktibodh), 12 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas10_saharsh_swikara.mp3",
+          "duration_sec": 380,
+          "size_bytes": 1905117
         }
       ]
     }
