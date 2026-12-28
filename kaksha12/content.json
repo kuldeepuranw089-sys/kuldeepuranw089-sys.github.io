@@ -1,5 +1,5 @@
 {
-  "version": 93,
+  "version": 94,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -40,6 +40,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch2_apathit_kavyaansh.mp3",
           "duration_sec": 2311,
           "size_bytes": 11553717
+        },
+        {
+          "id": "hindi_ch3_karyalayin_rachnatmak",
+          "title": "3. Karyalayin Hindi aur Rachnatmak Lekhan (कार्यालयीन हिन्दी और रचनात्मक लेखन)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch3_karyalayin_rachnatmak.mp3",
+          "duration_sec": 2501,
+          "size_bytes": 12508077
         }
       ]
     },
