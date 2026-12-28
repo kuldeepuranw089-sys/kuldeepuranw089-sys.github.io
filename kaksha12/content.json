@@ -1,5 +1,5 @@
 {
-  "version": 133,
+  "version": 134,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -680,6 +680,27 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_abhyas10_vidrohi_rajya.mp3",
           "duration_sec": 635,
           "size_bytes": 3175917
+        },
+        {
+          "id": "itihaas-abhyas-11",
+          "title": "Itihaas — Abhyas 11: Mahatma Gandhi aur Rashtriya Aandolan, 12 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_abhyas11_gandhi_aandolan.mp3",
+          "duration_sec": 688,
+          "size_bytes": 3441477
+        },
+        {
+          "id": "itihaas-abhyas-12",
+          "title": "Itihaas — Abhyas 12: Samvidhan ka Nirman, 12 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_abhyas12_samvidhan_nirman.mp3",
+          "duration_sec": 405,
+          "size_bytes": 2027757
+        },
+        {
+          "id": "itihaas-abhyas-13",
+          "title": "Itihaas — Abhyas 13: Dakshin Kosal - Chhattisgarh, 12 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_abhyas13_dakshin_kosal.mp3",
+          "duration_sec": 696,
+          "size_bytes": 3481917
         }
       ]
     }
