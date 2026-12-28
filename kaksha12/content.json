@@ -1,5 +1,5 @@
 {
-  "version": 139,
+  "version": 140,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -792,6 +792,20 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_abhyas13_loktantrik_sankat.mp3",
           "duration_sec": 236,
           "size_bytes": 1182357
+        },
+        {
+          "id": "rajniti-abhyas-14",
+          "title": "Rajniti — Abhyas 14: Kshetriya Aakankshayen, 6 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_abhyas14_kshetriya_aakankshayen.mp3",
+          "duration_sec": 254,
+          "size_bytes": 1274517
+        },
+        {
+          "id": "rajniti-abhyas-15",
+          "title": "Rajniti — Abhyas 15: Bharatiya Rajneeti Naye Badlav, 6 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_abhyas15_naye_badlav.mp3",
+          "duration_sec": 293,
+          "size_bytes": 1466757
         }
       ]
     }
