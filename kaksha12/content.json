@@ -1,5 +1,5 @@
 {
-  "version": 140,
+  "version": 141,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -806,6 +806,20 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_abhyas15_naye_badlav.mp3",
           "duration_sec": 293,
           "size_bytes": 1466757
+        },
+        {
+          "id": "hindi-abhyas-1",
+          "title": "Hindi — Abhyas 1: Apathit Gadyansh, 12 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas1_apathit_gadyansh.mp3",
+          "duration_sec": 320,
+          "size_bytes": 1602357
+        },
+        {
+          "id": "hindi-abhyas-2",
+          "title": "Hindi — Abhyas 2: Apathit Kavyansh, 12 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas2_apathit_kavyansh.mp3",
+          "duration_sec": 264,
+          "size_bytes": 1320717
         }
       ]
     }
