@@ -1,5 +1,5 @@
 {
-  "version": 155,
+  "version": 156,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -953,6 +953,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas21_pahalwan_ki_dholak.mp3",
           "duration_sec": 313,
           "size_bytes": 1567917
+        },
+        {
+          "id": "hindi-abhyas-22",
+          "title": "Hindi — Abhyas 22: Shirish ke Phool (Hazari Prasad Dwivedi)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas22_shirish_ke_phool.mp3",
+          "duration_sec": 276,
+          "size_bytes": 1380117
         }
       ]
     }
