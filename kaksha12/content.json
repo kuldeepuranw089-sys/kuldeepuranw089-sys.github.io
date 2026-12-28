@@ -1,5 +1,5 @@
 {
-  "version": 126,
+  "version": 127,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -214,6 +214,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_ch1_harappa.mp3",
           "duration_sec": 3635,
           "size_bytes": 18176877
+        },
+        {
+          "id": "itihaas-abhyas-1",
+          "title": "Abhyas 1: Harappa Sabhyata - 12 Prashn (अभ्यास 1: हड़प्पा सभ्यता, 12 प्रश्न)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_abhyas1_harappa.mp3",
+          "duration_sec": 661,
+          "size_bytes": 3305877
         },
         {
           "id": "itihaas_ch2_raja_kisan_nagar",
