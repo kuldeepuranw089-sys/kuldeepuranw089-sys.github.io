@@ -1,5 +1,5 @@
 {
-  "version": 91,
+  "version": 92,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -163,6 +163,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_ch5_suraksha.mp3",
           "duration_sec": 1836,
           "size_bytes": 9179157
+        },
+        {
+          "id": "rajniti_ch6_loktantrik_adhikar",
+          "title": "6. Loktantrik Adhikar (लोकतांत्रिक अधिकार)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_ch6_loktantrik_adhikar.mp3",
+          "duration_sec": 1841,
+          "size_bytes": 9205317
         },
         {
           "id": "rajniti_ch7_vaishvikaran",
