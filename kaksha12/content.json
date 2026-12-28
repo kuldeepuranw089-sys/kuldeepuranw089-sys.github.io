@@ -1,5 +1,5 @@
 {
-  "version": 102,
+  "version": 103,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -61,6 +61,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch5_din_jaldi.mp3",
           "duration_sec": 2313,
           "size_bytes": 11566557
+        },
+        {
+          "id": "hindi_ch6_patang",
+          "title": "6. Patang - Alok Dhanwa (पतंग - आलोक धन्वा)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch6_patang.mp3",
+          "duration_sec": 2304,
+          "size_bytes": 11519757
         }
       ]
     },
@@ -136,6 +143,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_ch2_raja_kisan_nagar.mp3",
           "duration_sec": 3373,
           "size_bytes": 16863717
+        },
+        {
+          "id": "itihaas_ch3_bandhutva_jati_varg",
+          "title": "3. Bandhutva, Jati tatha Varg (बंधुत्व, जाति तथा वर्ग)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_ch3_bandhutva_jati_varg.mp3",
+          "duration_sec": 3145,
+          "size_bytes": 15726477
         }
       ]
     },
