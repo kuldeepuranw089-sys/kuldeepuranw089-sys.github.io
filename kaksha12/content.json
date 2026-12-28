@@ -1,6 +1,6 @@
 {
-  "version": 118,
-  "updated": "2026-12-26",
+  "version": 119,
+  "updated": "2026-12-28",
   "subjects": [
     {
       "id": "hindi",
@@ -205,64 +205,9 @@
       ]
     },
     {
-      "id": "hindi_kavya",
-      "name": "Hindi Kavya - Aaroh Bhag 2",
-      "chapters": [
-        {
-          "id": "hindi_kaimare_mein_band_apahij",
-          "title": "Hindi - Kaimare Mein Band Apahij - Raghuvir Sahay (कैमरे में बंद अपाहिज)",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_kaimare_mein_band_apahij.mp3",
-          "duration_sec": 1519,
-          "size_bytes": 15189885
-        },
-        {
-          "id": "hindi_aatma_parichay",
-          "title": "Hindi - Aatma Parichay - Harivansh Rai Bachchan (आत्म-परिचय)",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_aatma_parichay.mp3",
-          "duration_sec": 1536,
-          "size_bytes": 15363165
-        },
-        {
-          "id": "hindi_patang",
-          "title": "Hindi - Patang (पतंग) - Alok Dhanwa",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_patang.mp3",
-          "duration_sec": 1896,
-          "size_bytes": 18961965
-        },
-        {
-          "id": "hindi_kavita_ke_bahane",
-          "title": "Hindi - Kavita ke Bahane (कविता के बहाने) - Kunwar Narayan",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_kavita_ke_bahane.mp3",
-          "duration_sec": 1443,
-          "size_bytes": 14433165
-        }
-      ]
-    },
-    {
       "id": "itihaas",
       "name": "History",
       "chapters": [
-        {
-          "id": "itihaas_1",
-          "title": "History - All Lessons So Far, Part 1",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_1.mp3",
-          "duration_sec": 2048,
-          "size_bytes": 20484045
-        },
-        {
-          "id": "itihaas_2",
-          "title": "History - All Lessons So Far, Part 2",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_2.mp3",
-          "duration_sec": 2048,
-          "size_bytes": 20484045
-        },
-        {
-          "id": "itihaas_3",
-          "title": "History - All Lessons So Far, Part 3",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_3.mp3",
-          "duration_sec": 2048,
-          "size_bytes": 20484045
-        },
         {
           "id": "itihaas_ch1_harappa",
           "title": "1. Eent, Manke tatha Asthiyan - Harappa Sabhyata (ईंटें, मनके तथा अस्थियाँ - हड़प्पा सभ्यता)",
@@ -318,13 +263,6 @@
       "id": "rajniti",
       "name": "Political Science",
       "chapters": [
-        {
-          "id": "rajniti_1",
-          "title": "Political Science - Chapters 1-3",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_1.mp3",
-          "duration_sec": 1760,
-          "size_bytes": 17603685
-        },
         {
           "id": "rajniti_ch1_sheet_yuddh",
           "title": "1. Sheet Yuddh ka Daur (शीतयुद्ध का दौर)",
@@ -557,14 +495,14 @@
         },
         {
           "id": "english_vistas_6_on_the_face_of_it",
-          "title": "5. On the Face of It (ऑन द फेस ऑफ इट)",
+          "title": "6. On the Face of It (ऑन द फेस ऑफ इट)",
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_vistas_6_on_the_face_of_it.mp3",
           "duration_sec": 1546,
           "size_bytes": 9274845
         },
         {
           "id": "english_vistas_7_memories_of_childhood",
-          "title": "6. Memories of Childhood (मेमोरीज ऑफ चाइल्डहुड)",
+          "title": "8. Memories of Childhood (मेमोरीज ऑफ चाइल्डहुड)",
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_vistas_7_memories_of_childhood.mp3",
           "duration_sec": 1489,
           "size_bytes": 8935005
