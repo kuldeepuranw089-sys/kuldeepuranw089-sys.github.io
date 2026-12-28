@@ -1,5 +1,5 @@
 {
-  "version": 172,
+  "version": 173,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -1107,6 +1107,20 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_abhyas_poem4.mp3",
           "duration_sec": 547,
           "size_bytes": 2737917
+        },
+        {
+          "id": "english-abhyas-poem5",
+          "title": "English — Abhyas: Aunt Jennifer's Tigers",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_abhyas_poem5.mp3",
+          "duration_sec": 517,
+          "size_bytes": 2588877
+        },
+        {
+          "id": "english-abhyas-vistas1",
+          "title": "English — Abhyas: The Third Level",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_abhyas_vistas1.mp3",
+          "duration_sec": 562,
+          "size_bytes": 2811717
         }
       ]
     }
