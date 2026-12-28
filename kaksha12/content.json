@@ -1,5 +1,5 @@
 {
-  "version": 73,
+  "version": 74,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -108,102 +108,102 @@
       "name": "English",
       "chapters": [
         {
-          "id": "english_last_lesson_v4",
+          "id": "english_last_lesson_v5",
           "title": "1. The Last Lesson (द लास्ट लेसन)",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_last_lesson_v4.mp3",
-          "duration_sec": 1450,
-          "size_bytes": 8700861
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_last_lesson_v5.mp3",
+          "duration_sec": 1957,
+          "size_bytes": 11742141
         },
         {
-          "id": "english_lost_spring_v4",
+          "id": "english_lost_spring_v5",
           "title": "2. Lost Spring (लॉस्ट स्प्रिंग)",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_lost_spring_v4.mp3",
-          "duration_sec": 2157,
-          "size_bytes": 12941229
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_lost_spring_v5.mp3",
+          "duration_sec": 2450,
+          "size_bytes": 14704221
         },
         {
-          "id": "english_deep_water_v4",
+          "id": "english_deep_water_v5",
           "title": "3. Deep Water (डीप वाटर)",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_deep_water_v4.mp3",
-          "duration_sec": 1997,
-          "size_bytes": 11986509
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_deep_water_v5.mp3",
+          "duration_sec": 2242,
+          "size_bytes": 13450269
         },
         {
-          "id": "english_rattrap_v4",
+          "id": "english_rattrap_v5",
           "title": "4. The Rattrap (द रैट्रैप)",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_rattrap_v4.mp3",
-          "duration_sec": 2387,
-          "size_bytes": 14321901
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_rattrap_v5.mp3",
+          "duration_sec": 2736,
+          "size_bytes": 16414797
         },
         {
-          "id": "english_indigo_v4",
+          "id": "english_indigo_v5",
           "title": "5. Indigo (इंडिगो)",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_indigo_v4.mp3",
-          "duration_sec": 2082,
-          "size_bytes": 12495981
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_indigo_v5.mp3",
+          "duration_sec": 2357,
+          "size_bytes": 14142189
         },
         {
-          "id": "english_poets_pancakes_v4",
+          "id": "english_poets_pancakes_v5",
           "title": "6. Poets and Pancakes (पोएट्स एंड पैनकेक्स)",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poets_pancakes_v4.mp3",
-          "duration_sec": 1972,
-          "size_bytes": 11836317
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poets_pancakes_v5.mp3",
+          "duration_sec": 3106,
+          "size_bytes": 18634269
         },
         {
-          "id": "english_the_interview_v4",
+          "id": "english_the_interview_v5",
           "title": "7. The Interview (द इंटरव्यू)",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_the_interview_v4.mp3",
-          "duration_sec": 2272,
-          "size_bytes": 13631997
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_the_interview_v5.mp3",
+          "duration_sec": 2776,
+          "size_bytes": 16656285
         },
         {
-          "id": "english_going_places_v4",
+          "id": "english_going_places_v5",
           "title": "8. Going Places (गोइंग प्लेसेस)",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_going_places_v4.mp3",
-          "duration_sec": 2014,
-          "size_bytes": 12084861
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_going_places_v5.mp3",
+          "duration_sec": 1958,
+          "size_bytes": 11751357
         },
         {
-          "id": "english_poem1_my_mother_v4",
+          "id": "english_poem1_my_mother_v5",
           "title": "1. My Mother at Sixty-six (माय मदर एट सिक्सटी-सिक्स)",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem1_my_mother_v4.mp3",
-          "duration_sec": 880,
-          "size_bytes": 5281149
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem1_my_mother_v5.mp3",
+          "duration_sec": 949,
+          "size_bytes": 5694141
         },
         {
-          "id": "english_poem2_keeping_quiet_v4",
+          "id": "english_poem2_keeping_quiet_v5",
           "title": "2. Keeping Quiet (कीपिंग क्वाइट)",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem2_keeping_quiet_v4.mp3",
-          "duration_sec": 1044,
-          "size_bytes": 6266973
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem2_keeping_quiet_v5.mp3",
+          "duration_sec": 1021,
+          "size_bytes": 6127149
         },
         {
-          "id": "english_poem3_thing_of_beauty_v4",
+          "id": "english_poem3_thing_of_beauty_v5",
           "title": "3. A Thing of Beauty (अ थिंग ऑफ ब्यूटी)",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem3_thing_of_beauty_v4.mp3",
-          "duration_sec": 1055,
-          "size_bytes": 6328461
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem3_thing_of_beauty_v5.mp3",
+          "duration_sec": 1052,
+          "size_bytes": 6312621
         },
         {
-          "id": "english_poem4_roadside_stand_v4",
+          "id": "english_poem4_roadside_stand_v5",
           "title": "4. A Roadside Stand (अ रोडसाइड स्टैंड)",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem4_roadside_stand_v4.mp3",
-          "duration_sec": 1083,
-          "size_bytes": 6501549
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem4_roadside_stand_v5.mp3",
+          "duration_sec": 1312,
+          "size_bytes": 7875453
         },
         {
-          "id": "english_poem5_aunt_jennifers_tigers_v4",
+          "id": "english_poem5_aunt_jennifers_tigers_v5",
           "title": "5. Aunt Jennifer's Tigers (आंट जेनिफर टाइगर्स)",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem5_aunt_jennifers_tigers_v4.mp3",
-          "duration_sec": 1087,
-          "size_bytes": 6522141
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_poem5_aunt_jennifers_tigers_v5.mp3",
+          "duration_sec": 1459,
+          "size_bytes": 8756733
         },
         {
-          "id": "english_vistas1_third_level_v4",
+          "id": "english_vistas1_third_level_v5",
           "title": "1. The Third Level (द थर्ड लेवल)",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_vistas1_third_level_v4.mp3",
-          "duration_sec": 1472,
-          "size_bytes": 8834637
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_vistas1_third_level_v5.mp3",
+          "duration_sec": 1422,
+          "size_bytes": 8531373
         },
         {
           "id": "english_vistas2_tiger_king_v4",
