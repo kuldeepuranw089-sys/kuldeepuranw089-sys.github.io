@@ -1,5 +1,5 @@
 {
-  "version": 148,
+  "version": 149,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -890,6 +890,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas12_badalrag.mp3",
           "duration_sec": 397,
           "size_bytes": 1987317
+        },
+        {
+          "id": "hindi-abhyas-13",
+          "title": "Hindi — Abhyas 13: Kavitavali (Tulsidas), 12 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas13_kavitavali.mp3",
+          "duration_sec": 421,
+          "size_bytes": 2109357
         }
       ]
     }
