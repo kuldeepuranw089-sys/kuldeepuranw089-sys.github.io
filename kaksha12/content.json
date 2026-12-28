@@ -1,5 +1,5 @@
 {
-  "version": 105,
+  "version": 106,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -89,6 +89,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch9_kaimare_band_apahij.mp3",
           "duration_sec": 2453,
           "size_bytes": 12268557
+        },
+        {
+          "id": "hindi_ch10_saharsh_swikara",
+          "title": "10. Saharsh Swikara Hai - Muktibodh (सहर्ष स्वीकारा है)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch10_saharsh_swikara.mp3",
+          "duration_sec": 2353,
+          "size_bytes": 11764917
         }
       ]
     },
@@ -178,6 +185,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_ch4_vicharak_vishwas.mp3",
           "duration_sec": 3214,
           "size_bytes": 16072557
+        },
+        {
+          "id": "itihaas_ch5_yatriyon_nazariye",
+          "title": "5. Yatriyon ke Nazariye (यात्रियों के नज़रिये)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_ch5_yatriyon_nazariye.mp3",
+          "duration_sec": 2853,
+          "size_bytes": 14266077
         }
       ]
     },
