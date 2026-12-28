@@ -1,5 +1,5 @@
 {
-  "version": 122,
+  "version": 124,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -277,6 +277,27 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_ch10_vidrohi_rajya_1857.mp3",
           "duration_sec": 2845,
           "size_bytes": 14227677
+        },
+        {
+          "id": "itihaas-ch11",
+          "title": "11. Mahatma Gandhi aur Rashtriya Aandolan (महात्मा गांधी और राष्ट्रीय आंदोलन)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_ch11_gandhi_rashtriya_aandolan.mp3",
+          "duration_sec": 2725,
+          "size_bytes": 13623477
+        },
+        {
+          "id": "itihaas-ch12",
+          "title": "12. Samvidhan ka Nirman (संविधान का निर्माण)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_ch12_samvidhan_nirman.mp3",
+          "duration_sec": 2721,
+          "size_bytes": 13607877
+        },
+        {
+          "id": "itihaas-ch13",
+          "title": "13. Dakshin Kaushal: Chhattisgarh (दक्षिण कौशल: छत्तीसगढ़)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_ch13_dakshin_kaushal_chhattisgarh.mp3",
+          "duration_sec": 2947,
+          "size_bytes": 14733477
         }
       ]
     },
