@@ -1,5 +1,5 @@
 {
-  "version": 80,
+  "version": 81,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -100,6 +100,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_1.mp3",
           "duration_sec": 1760,
           "size_bytes": 17603685
+        },
+        {
+          "id": "rajniti_ch4_antarrashtriya_sangathan",
+          "title": "4. Antarrashtriya Sangathan (अंतर्राष्ट्रीय संगठन)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_ch4_antarrashtriya_sangathan.mp3",
+          "duration_sec": 2254,
+          "size_bytes": 13522125
         }
       ]
     },
