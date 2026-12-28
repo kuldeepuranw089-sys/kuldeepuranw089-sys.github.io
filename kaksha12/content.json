@@ -1,5 +1,5 @@
 {
-  "version": 128,
+  "version": 129,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -617,6 +617,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_abhyas1_harappa.mp3",
           "duration_sec": 661,
           "size_bytes": 3305877
+        },
+        {
+          "id": "itihaas-abhyas-2",
+          "title": "Itihaas — Abhyas 2: Raja, Kisan aur Nagar, 12 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_abhyas2_raja_kisan_nagar.mp3",
+          "duration_sec": 643,
+          "size_bytes": 3215157
         }
       ]
     }
