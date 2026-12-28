@@ -1,5 +1,5 @@
 {
-  "version": 161,
+  "version": 163,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -995,6 +995,27 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas27_ateet_ke_paon.mp3",
           "duration_sec": 442,
           "size_bytes": 2210157
+        },
+        {
+          "id": "rajniti-sambhavit-2027",
+          "title": "Sambhavit Prashn 2027 — Rajniti (20 Prashn)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_sambhavit_2027.mp3",
+          "duration_sec": 939,
+          "size_bytes": 4696077
+        },
+        {
+          "id": "english-sambhavit-2027",
+          "title": "Sambhavit Prashn 2027 — English (20 Prashn)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_sambhavit_2027.mp3",
+          "duration_sec": 1317,
+          "size_bytes": 6586917
+        },
+        {
+          "id": "hindi-sambhavit-2027-1",
+          "title": "Sambhavit Prashn 2027 — Hindi, Set 1: Kavya aur Gadya (25 Prashn)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_sambhavit_2027_1.mp3",
+          "duration_sec": 1320,
+          "size_bytes": 6600477
         }
       ]
     }
