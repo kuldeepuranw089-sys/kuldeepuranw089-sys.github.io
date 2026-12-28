@@ -1,5 +1,5 @@
 {
-  "version": 163,
+  "version": 164,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -1016,6 +1016,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_sambhavit_2027_1.mp3",
           "duration_sec": 1320,
           "size_bytes": 6600477
+        },
+        {
+          "id": "hindi-sambhavit-2027-2",
+          "title": "Sambhavit Prashn 2027 — Hindi, Set 2: Vyakaran aur Rachana (25 Prashn)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_sambhavit_2027_2.mp3",
+          "duration_sec": 630,
+          "size_bytes": 3153957
         }
       ]
     }
