@@ -1,5 +1,5 @@
 {
-  "version": 165,
+  "version": 166,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -1030,6 +1030,20 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_abhyas_prose1.mp3",
           "duration_sec": 676,
           "size_bytes": 3382317
+        },
+        {
+          "id": "english-abhyas-prose2",
+          "title": "English — Abhyas: Lost Spring (12 Prashn)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_abhyas_prose2.mp3",
+          "duration_sec": 626,
+          "size_bytes": 3134157
+        },
+        {
+          "id": "english-abhyas-prose3",
+          "title": "English — Abhyas: Deep Water (12 Prashn)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_abhyas_prose3.mp3",
+          "duration_sec": 587,
+          "size_bytes": 2939157
         }
       ]
     }
