@@ -1,5 +1,5 @@
 {
-  "version": 146,
+  "version": 147,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -876,6 +876,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas10_saharsh_swikara.mp3",
           "duration_sec": 380,
           "size_bytes": 1905117
+        },
+        {
+          "id": "hindi-abhyas-11",
+          "title": "Hindi — Abhyas 11: Usha (Shamsher Bahadur Singh), 10 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas11_usha.mp3",
+          "duration_sec": 317,
+          "size_bytes": 1588917
         }
       ]
     }
