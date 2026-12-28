@@ -1,5 +1,5 @@
 {
-  "version": 171,
+  "version": 172,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -1093,6 +1093,20 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_abhyas_poem2.mp3",
           "duration_sec": 567,
           "size_bytes": 2837157
+        },
+        {
+          "id": "english-abhyas-poem3",
+          "title": "English — Abhyas: Keeping Quiet",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_abhyas_poem3.mp3",
+          "duration_sec": 585,
+          "size_bytes": 2926917
+        },
+        {
+          "id": "english-abhyas-poem4",
+          "title": "English — Abhyas: A Thing of Beauty",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_abhyas_poem4.mp3",
+          "duration_sec": 547,
+          "size_bytes": 2737917
         }
       ]
     }
