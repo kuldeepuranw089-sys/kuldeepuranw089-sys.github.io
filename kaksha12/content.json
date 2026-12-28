@@ -1,5 +1,5 @@
 {
-  "version": 157,
+  "version": 158,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -967,6 +967,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas23_shram_vibhajan.mp3",
           "duration_sec": 299,
           "size_bytes": 1497717
+        },
+        {
+          "id": "hindi-abhyas-24",
+          "title": "Hindi — Abhyas 24: Kya Likhoon (Padumlal Punnalal Bakshi)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas24_kya_likhoon.mp3",
+          "duration_sec": 331,
+          "size_bytes": 1654557
         }
       ]
     }
