@@ -1,5 +1,5 @@
 {
-  "version": 114,
+  "version": 115,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -201,6 +201,20 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch24_kya_likhoon.mp3",
           "duration_sec": 2539,
           "size_bytes": 12696717
+        },
+        {
+          "id": "hindi_ch25_silver_wedding",
+          "title": "25. Silver Wedding - Manohar Shyam Joshi (सिल्वर वैडिंग)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch25_silver_wedding.mp3",
+          "duration_sec": 2198,
+          "size_bytes": 10990557
+        },
+        {
+          "id": "hindi_ch26_joojh",
+          "title": "26. Joojh - Anand Yadav (जूझ)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch26_joojh.mp3",
+          "duration_sec": 2111,
+          "size_bytes": 10556517
         }
       ]
     },
