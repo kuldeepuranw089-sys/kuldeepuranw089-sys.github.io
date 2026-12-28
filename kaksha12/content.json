@@ -1,5 +1,5 @@
 {
-  "version": 147,
+  "version": 148,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -883,6 +883,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas11_usha.mp3",
           "duration_sec": 317,
           "size_bytes": 1588917
+        },
+        {
+          "id": "hindi-abhyas-12",
+          "title": "Hindi — Abhyas 12: Badalrag (Nirala), 12 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas12_badalrag.mp3",
+          "duration_sec": 397,
+          "size_bytes": 1987317
         }
       ]
     }
