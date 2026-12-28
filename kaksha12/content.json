@@ -1,5 +1,5 @@
 {
-  "version": 141,
+  "version": 142,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -820,6 +820,20 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas2_apathit_kavyansh.mp3",
           "duration_sec": 264,
           "size_bytes": 1320717
+        },
+        {
+          "id": "hindi-abhyas-3",
+          "title": "Hindi — Abhyas 3: Karyalayin Hindi aur Rachnatmak Lekhan, 12 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas3_karyalayin_rachnatmak.mp3",
+          "duration_sec": 482,
+          "size_bytes": 2412957
+        },
+        {
+          "id": "hindi-abhyas-4",
+          "title": "Hindi — Abhyas 4: Aatmaparichay (Harivanshrai Bachchan), 12 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas4_aatmaparichay.mp3",
+          "duration_sec": 409,
+          "size_bytes": 2043357
         }
       ]
     }
