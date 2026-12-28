@@ -1,5 +1,5 @@
 {
-  "version": 101,
+  "version": 102,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -54,6 +54,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch4_aatmaparichay.mp3",
           "duration_sec": 2388,
           "size_bytes": 11943957
+        },
+        {
+          "id": "hindi_ch5_din_jaldi",
+          "title": "5. Din Jaldi Jaldi Dhalta Hai - Bachchan (दिन जल्दी जल्दी ढलता है)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch5_din_jaldi.mp3",
+          "duration_sec": 2313,
+          "size_bytes": 11566557
         }
       ]
     },
