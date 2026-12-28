@@ -1,5 +1,5 @@
 {
-  "version": 135,
+  "version": 136,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -722,6 +722,20 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_abhyas3_dakshin_eshiya.mp3",
           "duration_sec": 267,
           "size_bytes": 1336917
+        },
+        {
+          "id": "rajniti-abhyas-5",
+          "title": "Rajniti — Abhyas 5: Samkaleen Vishwa mein Suraksha, 7 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_abhyas5_suraksha.mp3",
+          "duration_sec": 299,
+          "size_bytes": 1494717
+        },
+        {
+          "id": "rajniti-abhyas-9",
+          "title": "Rajniti — Abhyas 9: Ek Dal ke Prabhutva ka Daur, 4 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_abhyas9_ek_dal.mp3",
+          "duration_sec": 181,
+          "size_bytes": 904677
         }
       ]
     }
