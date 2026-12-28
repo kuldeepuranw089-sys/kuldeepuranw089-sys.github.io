@@ -1,5 +1,5 @@
 {
-  "version": 132,
+  "version": 133,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -666,6 +666,20 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_abhyas8_kisan_jamindar_rajya.mp3",
           "duration_sec": 611,
           "size_bytes": 3056157
+        },
+        {
+          "id": "itihaas-abhyas-9",
+          "title": "Itihaas — Abhyas 9: Upniveshvad aur Dehaat, 12 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_abhyas9_upniveshvad_dehaat.mp3",
+          "duration_sec": 570,
+          "size_bytes": 2849757
+        },
+        {
+          "id": "itihaas-abhyas-10",
+          "title": "Itihaas — Abhyas 10: Vidrohi aur Rajya (1857), 12 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/itihaas_abhyas10_vidrohi_rajya.mp3",
+          "duration_sec": 635,
+          "size_bytes": 3175917
         }
       ]
     }
