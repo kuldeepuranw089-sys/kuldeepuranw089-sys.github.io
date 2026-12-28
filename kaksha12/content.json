@@ -1,5 +1,5 @@
 {
-  "version": 106,
+  "version": 107,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -96,6 +96,20 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch10_saharsh_swikara.mp3",
           "duration_sec": 2353,
           "size_bytes": 11764917
+        },
+        {
+          "id": "hindi_ch11_usha",
+          "title": "11. Usha - Shamsher Bahadur Singh (उषा)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch11_usha.mp3",
+          "duration_sec": 2360,
+          "size_bytes": 11800557
+        },
+        {
+          "id": "hindi_ch12_badalrag",
+          "title": "12. Badalrag - Nirala (बादलराग)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch12_badalrag.mp3",
+          "duration_sec": 2525,
+          "size_bytes": 12624117
         }
       ]
     },
