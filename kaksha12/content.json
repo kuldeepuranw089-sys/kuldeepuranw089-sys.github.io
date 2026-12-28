@@ -1,5 +1,5 @@
 {
-  "version": 98,
+  "version": 99,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -226,6 +226,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_ch13_loktantrik_sankat.mp3",
           "duration_sec": 1714,
           "size_bytes": 8570877
+        },
+        {
+          "id": "rajniti_ch14_kshetriya_aakanksha",
+          "title": "14. Kshetriya Aakankshayen (क्षेत्रीय आकांक्षाएँ)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_ch14_kshetriya_aakanksha.mp3",
+          "duration_sec": 1783,
+          "size_bytes": 8915157
         }
       ]
     },
