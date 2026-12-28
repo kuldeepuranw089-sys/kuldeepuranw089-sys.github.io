@@ -1,5 +1,5 @@
 {
-  "version": 154,
+  "version": 155,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -939,6 +939,20 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas19_bazaar_darshan.mp3",
           "duration_sec": 349,
           "size_bytes": 1744557
+        },
+        {
+          "id": "hindi-abhyas-20",
+          "title": "Hindi — Abhyas 20: Kaale Megha Paani De (Dharmvir Bharati)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas20_kaale_megha.mp3",
+          "duration_sec": 356,
+          "size_bytes": 1780557
+        },
+        {
+          "id": "hindi-abhyas-21",
+          "title": "Hindi — Abhyas 21: Pahalwan ki Dholak (Phanishwarnath Renu)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas21_pahalwan_ki_dholak.mp3",
+          "duration_sec": 313,
+          "size_bytes": 1567917
         }
       ]
     }
