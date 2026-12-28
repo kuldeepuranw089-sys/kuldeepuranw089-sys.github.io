@@ -1,5 +1,5 @@
 {
-  "version": 175,
+  "version": 176,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -1149,6 +1149,20 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_abhyas_vistas5.mp3",
           "duration_sec": 490,
           "size_bytes": 2452317
+        },
+        {
+          "id": "english-abhyas-vistas6",
+          "title": "English — Abhyas: Memories of Childhood",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_abhyas_vistas6.mp3",
+          "duration_sec": 536,
+          "size_bytes": 2682957
+        },
+        {
+          "id": "english-abhyas-vistas7",
+          "title": "English — Abhyas: Should Wizard Hit Mommy",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_abhyas_vistas7.mp3",
+          "duration_sec": 570,
+          "size_bytes": 2851677
         }
       ]
     }
