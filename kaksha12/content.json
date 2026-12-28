@@ -1,5 +1,5 @@
 {
-  "version": 158,
+  "version": 159,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -974,6 +974,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas24_kya_likhoon.mp3",
           "duration_sec": 331,
           "size_bytes": 1654557
+        },
+        {
+          "id": "hindi-abhyas-25",
+          "title": "Hindi — Abhyas 25: Silver Wedding (Manohar Shyam Joshi)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas25_silver_wedding.mp3",
+          "duration_sec": 491,
+          "size_bytes": 2457957
         }
       ]
     }
