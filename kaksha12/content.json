@@ -1,5 +1,5 @@
 {
-  "version": 100,
+  "version": 101,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -47,6 +47,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch3_karyalayin_rachnatmak.mp3",
           "duration_sec": 2501,
           "size_bytes": 12508077
+        },
+        {
+          "id": "hindi_ch4_aatmaparichay",
+          "title": "4. Aatmaparichay - Harivansh Rai Bachchan (आत्मपरिचय - हरिवंश राय बच्चन)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch4_aatmaparichay.mp3",
+          "duration_sec": 2388,
+          "size_bytes": 11943957
         }
       ]
     },
