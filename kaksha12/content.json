@@ -1,5 +1,5 @@
 {
-  "version": 104,
+  "version": 105,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -75,6 +75,20 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch7_kavita_ke_bahane.mp3",
           "duration_sec": 2536,
           "size_bytes": 12680157
+        },
+        {
+          "id": "hindi_ch8_baat_seedhi_thi",
+          "title": "8. Baat Seedhi Thi Par - Kunwar Narayan (बात सीधी थी पर)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch8_baat_seedhi_thi.mp3",
+          "duration_sec": 2368,
+          "size_bytes": 11840877
+        },
+        {
+          "id": "hindi_ch9_kaimare_band_apahij",
+          "title": "9. Kaimare Mein Band Apahij - Raghuvir Sahay (कैमरे में बंद अपाहिज)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch9_kaimare_band_apahij.mp3",
+          "duration_sec": 2453,
+          "size_bytes": 12268557
         }
       ]
     },
