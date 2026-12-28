@@ -1,5 +1,5 @@
 {
-  "version": 79,
+  "version": 80,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -244,36 +244,36 @@
           "id": "english_grammar_1_tense_sva",
           "title": "English Grammar 1 - Tense aur Subject-Verb Agreement",
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_grammar_1_tense_sva.mp3",
-          "duration_sec": 1248,
-          "size_bytes": 12487485
+          "duration_sec": 1587,
+          "size_bytes": 9519645
         },
         {
           "id": "english_grammar_2_voice",
           "title": "English Grammar 2 - Voice (Active aur Passive)",
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_grammar_2_voice.mp3",
-          "duration_sec": 1432,
-          "size_bytes": 14330205
+          "duration_sec": 1106,
+          "size_bytes": 6638205
         },
         {
           "id": "english_grammar_3_narration",
           "title": "English Grammar 3 - Narration (Direct aur Indirect)",
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_grammar_3_narration.mp3",
-          "duration_sec": 1381,
-          "size_bytes": 13812045
+          "duration_sec": 1132,
+          "size_bytes": 6794013
         },
         {
           "id": "english_grammar_4_clause",
           "title": "English Grammar 4 - Clause aur uske prakar",
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_grammar_4_clause.mp3",
-          "duration_sec": 1450,
-          "size_bytes": 14508525
+          "duration_sec": 976,
+          "size_bytes": 5859021
         },
         {
           "id": "english_writing_section_v2",
           "title": "English Writing - Notice, Advertisement, Letter, Article aur Report",
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_writing_section_v2.mp3",
-          "duration_sec": 2575,
-          "size_bytes": 25754685
+          "duration_sec": 1446,
+          "size_bytes": 8679405
         }
       ]
     }
