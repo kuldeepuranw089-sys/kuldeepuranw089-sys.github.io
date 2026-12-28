@@ -1,5 +1,5 @@
 {
-  "version": 159,
+  "version": 160,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -981,6 +981,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas25_silver_wedding.mp3",
           "duration_sec": 491,
           "size_bytes": 2457957
+        },
+        {
+          "id": "hindi-abhyas-26",
+          "title": "Hindi — Abhyas 26: Joojh (Anand Yadav)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas26_joojh.mp3",
+          "duration_sec": 348,
+          "size_bytes": 1739877
         }
       ]
     }
