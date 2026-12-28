@@ -1,5 +1,5 @@
 {
-  "version": 143,
+  "version": 144,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -848,6 +848,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas6_patang.mp3",
           "duration_sec": 374,
           "size_bytes": 1872357
+        },
+        {
+          "id": "hindi-abhyas-7",
+          "title": "Hindi — Abhyas 7: Kavita ke Bahane (Kunwar Narayan), 12 Prashn",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas7_kavita_ke_bahane.mp3",
+          "duration_sec": 408,
+          "size_bytes": 2041077
         }
       ]
     }
