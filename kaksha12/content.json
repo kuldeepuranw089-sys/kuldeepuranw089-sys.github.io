@@ -1,32 +1,11 @@
 {
-  "version": 115,
+  "version": 116,
   "updated": "2026-12-26",
   "subjects": [
     {
       "id": "hindi",
       "name": "Hindi",
       "chapters": [
-        {
-          "id": "hindi_1",
-          "title": "Hindi - All Lessons So Far, Part 1",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_1.mp3",
-          "duration_sec": 1954,
-          "size_bytes": 19543005
-        },
-        {
-          "id": "hindi_2",
-          "title": "Hindi - All Lessons So Far, Part 2",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_2.mp3",
-          "duration_sec": 1954,
-          "size_bytes": 19543005
-        },
-        {
-          "id": "hindi_3",
-          "title": "Hindi - All Lessons So Far, Part 3",
-          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_3.mp3",
-          "duration_sec": 1954,
-          "size_bytes": 19543005
-        },
         {
           "id": "hindi_ch1_apathit_ansh",
           "title": "1. Apathit Ansh - Gadyaansh (अपठित अंश - गद्यांश)",
@@ -215,6 +194,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch26_joojh.mp3",
           "duration_sec": 2111,
           "size_bytes": 10556517
+        },
+        {
+          "id": "hindi-ch27",
+          "title": "27. Ateet mein Dabe Paon (अतीत में दबे पाँव)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch27_ateet_ke_paon.mp3",
+          "duration_sec": 2161,
+          "size_bytes": 10806117
         }
       ]
     },
