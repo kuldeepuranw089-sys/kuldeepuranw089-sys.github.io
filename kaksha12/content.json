@@ -1,5 +1,5 @@
 {
-  "version": 112,
+  "version": 113,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -173,6 +173,20 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch20_kaale_megha.mp3",
           "duration_sec": 2214,
           "size_bytes": 11069157
+        },
+        {
+          "id": "hindi_ch21_pahalwan_dholak",
+          "title": "21. Pahalwan ki Dholak - Phanishwarnath Renu (पहलवान की ढोलक)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch21_pahalwan_dholak.mp3",
+          "duration_sec": 2254,
+          "size_bytes": 11270277
+        },
+        {
+          "id": "hindi_ch22_shirish_ke_phool",
+          "title": "22. Shirish ke Phool - Hazari Prasad Dwivedi (शिरीष के फूल)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_ch22_shirish_ke_phool.mp3",
+          "duration_sec": 2355,
+          "size_bytes": 11775957
         }
       ]
     },
