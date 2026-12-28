@@ -1,5 +1,5 @@
 {
-  "version": 176,
+  "version": 177,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -1163,6 +1163,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_abhyas_vistas7.mp3",
           "duration_sec": 570,
           "size_bytes": 2851677
+        },
+        {
+          "id": "english-abhyas-vistas8",
+          "title": "English — Abhyas: Evans Tries an O-Level",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_abhyas_vistas8.mp3",
+          "duration_sec": 618,
+          "size_bytes": 3092757
         }
       ]
     }
