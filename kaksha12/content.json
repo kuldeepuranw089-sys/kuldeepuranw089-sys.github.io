@@ -1,5 +1,5 @@
 {
-  "version": 99,
+  "version": 100,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -233,6 +233,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_ch14_kshetriya_aakanksha.mp3",
           "duration_sec": 1783,
           "size_bytes": 8915157
+        },
+        {
+          "id": "rajniti_ch15_naye_badlav",
+          "title": "15. Bharatiya Rajneeti - Naye Badlav (भारतीय राजनीति - नए बदलाव)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_ch15_naye_badlav.mp3",
+          "duration_sec": 1846,
+          "size_bytes": 9231357
         }
       ]
     },
