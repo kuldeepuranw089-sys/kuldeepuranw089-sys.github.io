@@ -1,5 +1,5 @@
 {
-  "version": 89,
+  "version": 90,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -163,6 +163,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_ch5_suraksha.mp3",
           "duration_sec": 1836,
           "size_bytes": 9179157
+        },
+        {
+          "id": "rajniti_ch7_vaishvikaran",
+          "title": "7. Vaishvikaran (वैश्वीकरण)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_ch7_vaishvikaran.mp3",
+          "duration_sec": 1803,
+          "size_bytes": 9017757
         }
       ]
     },
