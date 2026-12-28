@@ -1,5 +1,5 @@
 {
-  "version": 160,
+  "version": 161,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -988,6 +988,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas26_joojh.mp3",
           "duration_sec": 348,
           "size_bytes": 1739877
+        },
+        {
+          "id": "hindi-abhyas-27",
+          "title": "Hindi — Abhyas 27: Ateet mein Dabe Paon",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/hindi_abhyas27_ateet_ke_paon.mp3",
+          "duration_sec": 442,
+          "size_bytes": 2210157
         }
       ]
     }
