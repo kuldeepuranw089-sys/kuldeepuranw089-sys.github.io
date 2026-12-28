@@ -1,5 +1,5 @@
 {
-  "version": 169,
+  "version": 170,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -1065,6 +1065,20 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_abhyas_prose6.mp3",
           "duration_sec": 712,
           "size_bytes": 3562077
+        },
+        {
+          "id": "english-abhyas-prose7",
+          "title": "English — Abhyas: The Interview (12 Prashn)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_abhyas_prose7.mp3",
+          "duration_sec": 610,
+          "size_bytes": 3053877
+        },
+        {
+          "id": "english-abhyas-prose8",
+          "title": "English — Abhyas: Going Places (12 Prashn)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_abhyas_prose8.mp3",
+          "duration_sec": 555,
+          "size_bytes": 2774877
         }
       ]
     }
