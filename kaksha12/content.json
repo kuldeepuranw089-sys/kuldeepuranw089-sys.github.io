@@ -1,5 +1,5 @@
 {
-  "version": 174,
+  "version": 175,
   "updated": "2026-12-28",
   "subjects": [
     {
@@ -1135,6 +1135,20 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_abhyas_vistas3.mp3",
           "duration_sec": 576,
           "size_bytes": 2881077
+        },
+        {
+          "id": "english-abhyas-vistas4",
+          "title": "English — Abhyas: The Enemy",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_abhyas_vistas4.mp3",
+          "duration_sec": 559,
+          "size_bytes": 2796717
+        },
+        {
+          "id": "english-abhyas-vistas5",
+          "title": "English — Abhyas: On the Face of It",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/english_abhyas_vistas5.mp3",
+          "duration_sec": 490,
+          "size_bytes": 2452317
         }
       ]
     }
