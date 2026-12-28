@@ -1,5 +1,5 @@
 {
-  "version": 95,
+  "version": 96,
   "updated": "2026-12-26",
   "subjects": [
     {
@@ -205,6 +205,13 @@
           "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_ch10_niyojit_vikas.mp3",
           "duration_sec": 1770,
           "size_bytes": 8849877
+        },
+        {
+          "id": "rajniti_ch11_videsh_sambandh",
+          "title": "11. Bharat ke Videsh Sambandh (भारत के विदेश संबंध)",
+          "url": "https://kuldeepuranw089-sys.github.io/kaksha12/audio/rajniti_ch11_videsh_sambandh.mp3",
+          "duration_sec": 1783,
+          "size_bytes": 8914077
         }
       ]
     },
